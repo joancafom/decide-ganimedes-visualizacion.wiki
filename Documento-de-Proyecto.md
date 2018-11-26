@@ -1,4 +1,5 @@
-# Visualización G1 - 18/19 -
+
+# Visualización G1  - 18/19 -
 ID de Opera: [Grupo 12](http://opera.eii.us.es/egc/public/trabajo/ver/id/117) 
 ### Miembros
 
@@ -32,34 +33,36 @@ ID de Opera: [Grupo 12](http://opera.eii.us.es/egc/public/trabajo/ver/id/117)
 
 ### Roles
 
-En el equipo existirán 4 roles respecto a la gestión de código e incidencias:
-- __Creador:__ Persona que inicia la incidencia con el objetivo de generar un cambio. 
-- __Responsable:__ Su rol implica velar por que la incidencia se lleve a cabo de forma correcta.
-- __Encargado:__ Su labor es llevar a cabo los cambios necesarios para solventar la incidencia.
-- __Verificador:__ Debe comprobar que los cambios cumplen con los objetivos marcados. 
+Durante cada proceso de gestión de una incidencia, se verán involucrados los siguientes roles:
+- __Creador:__ Inicia la incidencia con el objetivo de generar un cambio. 
+- __Responsable:__ Vela por que el proceso de gestión de la incidencia se lleve a cabo de forma correcta.
+- __Encargado:__ Lleva a cabo los cambios necesarios para solventar la incidencia.
+- __Verificador:__ Comprueba que los cambios realizados por el Encargado cumplen con los objetivos marcados. 
 
 
 
 ### Gestión de incidencias internas
 
-Cualquier miembro del equipo podrá crear una nueva incidencia. Para crearla, el miembro en cuestión deberá informar previamente al resto del equipo y, seguidamente, procederá a su creación en la herramienta de tracking. Dicho miembro, toma el rol de __Creador__.
+Cualquier miembro del equipo puede crear una nueva incidencia. 	En primer lugar, la persona que desee crear una incidencia debe informar al resto del equipo. Será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido en el proceso de gestión de la misma como el __Creador__.
 
-Durante el proceso de creación, se deberá asignar la incidencia al responsable de la iteración funcional a la que ésta pertenece. Si se trata de una incidencia de carácter general, se asignará al coordinador. Esta persona pasará a ser la __Responsable__ de la incidencia. Automáticamente, tras su creación, la incidencia tendrá asignado el estado ``Nueva``.
+Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al responsable de la iteración funcional a la que pertenece la incidencia. Sin embargo, si la incidencia que se quiere crear es de carácter general y, por lo tanto, no pertenece a ninguna iteración funcional, se le asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
 
-El __Responsable__ está encargado de aceptar la incidencia, si lo considera oportuno, y junto a ello, asignarle a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__. Por tanto, el __Responsable__ deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a ``Aceptado``.
+El __Responsable__ de la incidencia debe analizarla y decidir si se aceptará. En caso de que así sea, le asignará a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__ de la incidencia. El __Responsable__ deberá dejar constancia de esta asignación en el _log_ de la incidencia, mediante un comentario que seguirá el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a ``Aceptado``. En el caso de que el __Responsable__ no considere oportuna la aceptación de la incidencia, cambiará su estado a ``Cerrado``, dándose por finalizada su gestión.
 
-Cuando el __Encargado__ esté preparado para analizar la incidencia y comenzar con los cambios, cambiará el estado de la misma a ``Comenzado``.
+Cuando el __Encargado__ se haya informado sobre la incidencia y esté preparado para comenzar con los cambios, cambiará el estado de la misma a ``Comenzado``.
 
-El __Encargado__, una vez realizado los cambios necesarios para el cumplimiento de la incidencia, cambiará su estado a ``Arreglado``. En caso de que el __Responsable__ haya tomado también el rol de __Encargado__, cuando pase la incidencia a estado ``Arreglado`` deberá asignarla a un miembro diferente del equipo para que lleve a cabo el rol de __Verificador__. Además, deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
+Una vez el __Encargado__ considere que ha completado los cambios necesarios para la resolución de la incidencia, cambiará su estado a ``Arreglado``. En caso de que el __Responsable__ haya desempeñado también el rol de __Encargado__, cuando cambie la incidencia a estado ``Arreglado`` deberá asignársela a un miembro diferente del equipo para que desempeñe el rol de __Verificador__. Además, deberá dejar constancia de esta asignación en el _log_ de la incidencia, mediante un comentario que seguirá el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
 
-Una vez la incidencia se encuentre en estado ``Arreglado``, el __Verificador__, que por defecto es a su vez el __Responsable__, deberá comprobar que los cambios cumplen con los objetivos marcados. Si es así, cambiará el estado de la incidencia a ``Verificado``.
+Una vez la incidencia se encuentre en estado ``Arreglado``, el __Verificador__, que por defecto es a su vez el __Responsable__, deberá comprobar que los cambios cumplen con los objetivos marcados. Si es así, cambiará el estado de la incidencia a ``Verificado``. Si por el contrario, el __Verificador__ considera que no se cumple con los objetivos, cambiará el estado de la incidencia a ``Aceptado`` y dejará constancia de la reprobación mediante un comentario en el _log_ de la incidencia que seguirá el siguiente formato: "__[Reprobada]__ _Motivos_", donde _Motivos_ se sustituirá por una explicación suficientemente detallada de los motivos de la reprobación.
 
-Por último, será el __Responsable__ el que cambie la incidencia al estado ``Cerrado``.
+Por último, será el __Responsable__ quien cambie las incidencias de estado ``Verificado`` a estado ``Cerrado``.
 
 #### Plantilla de incidencias internas
-___Título:___  Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
+___Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
-__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un _commit_, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al _commit_ _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el _commit_. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
+__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los miembros que no hayan creado la incidencia puedan comprenderla y/o reproducirla.
+Cuando una incidencia esté relacionada con un _commit_, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al _commit_ _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el _commit_.
+En el caso de que la incidencia informe sobre un _bug_, este campo deberá incluir los pasos necesarios para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
 
  \* _Línea en blanco_\*
  
@@ -74,18 +77,32 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <u>Hacia otro subsistema </u>
 
-Cuando un miembro del equipo encuentre alguna incidencia relacionada con otro subsistema, este deberá informar al resto del equipo antes de proceder a su creación. Esta nueva incidencia será asignada al coordinador del equipo, que se encargará de comunicarla y posteriormente crearla en el repositorio en común con los demás coordinadores.  __PENDIENTE DE COPIAR DEL PROYECTO PRINCIPAL__
+Cualquier miembro del equipo puede crear una nueva incidencia relacionada con otro subsistema. En primer lugar, la persona que desee crear una incidencia debe informar al resto del equipo. Será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido internamente en el proceso de gestión de la misma como el __Creador__.
+
+Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará internamente el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
+
+El __Responsable__ se encargará de comunicar la incidencia al subsistema con el que está relacionada y posteriormente crearla en el repositorio en común con los demás coordinadores.
+
+__PENDIENTE DE DEFINIR EL PROTOCOLO COMÚN ENTRE SUBSISTEMAS__
 
 <u>Hacia nuestro subsistema</u>
 
-Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador mediante el sistema de tracking del repositorio en común con el resto de coordinadores. El coordinador será entonces el encargado de aceptarla y añadirla a nuestro propio sistema, informando previamente a todos los miembros. La nueva incidencia quedará asignada al responsable de la iteración funcional correspondiente  __PENDIENTE DE COPIAR DEL PROYECTO PRINCIPAL__
+Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador del equipo mediante el sistema de gestión de incidencias del repositorio en común con el resto de coordinadores.
+
+El coordinador será entonces el encargado de aceptar la incidencia y crearla en nuestro propio sistema.  Primeramente, debe informar al resto del equipo y será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido internamente en el proceso de gestión de la misma como el __Creador__.
+
+Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al responsable de la iteración funcional a la que pertenece la incidencia. Sin embargo, si la incidencia que se quiere crear es de carácter general y, por lo tanto, no pertenece a ninguna iteración funcional, se le asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
+
+__PENDIENTE DE DEFINIR EL PROTOCOLO COMÚN ENTRE SUBSISTEMAS__
 
 
 
 #### Plantilla de incidencias externas
-___Título:___ Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
+___Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
-__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un commit, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al commit _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el commit. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
+__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los miembros que no hayan creado la incidencia puedan comprenderla y/o reproducirla.
+Cuando una incidencia esté relacionada con un _commit_, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al _commit_ _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el _commit_.
+En el caso de que la incidencia informe sobre un _bug_, este campo deberá incluir los pasos necesarios para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
 
  \* _Línea en blanco_\*
  
