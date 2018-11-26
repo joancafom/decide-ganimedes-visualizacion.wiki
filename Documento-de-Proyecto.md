@@ -58,6 +58,7 @@ Por último, será el __Responsable__ el que cambie la incidencia al estado ``Ce
 
 #### Plantilla de incidencias internas
 ___Título:___  Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
+
 __Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un _commit_, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al _commit_ _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el _commit_. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
 
  \* _Línea en blanco_\*
@@ -72,15 +73,18 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 ### Gestión de incidencias externas
 
 <u>Hacia otro subsistema </u>
+
 Cuando un miembro del equipo encuentre alguna incidencia relacionada con otro subsistema, este deberá informar al resto del equipo antes de proceder a su creación. Esta nueva incidencia será asignada al coordinador del equipo, que se encargará de comunicarla y posteriormente crearla en el repositorio en común con los demás coordinadores.  __PENDIENTE DE COPIAR DEL PROYECTO PRINCIPAL__
 
 <u>Hacia nuestro subsistema</u>
+
 Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador mediante el sistema de tracking del repositorio en común con el resto de coordinadores. El coordinador será entonces el encargado de aceptarla y añadirla a nuestro propio sistema, informando previamente a todos los miembros. La nueva incidencia quedará asignada al responsable de la iteración funcional correspondiente  __PENDIENTE DE COPIAR DEL PROYECTO PRINCIPAL__
 
 
 
 #### Plantilla de incidencias externas
 ___Título:___ Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
+
 __Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un commit, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al commit _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el commit. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
 
  \* _Línea en blanco_\*
