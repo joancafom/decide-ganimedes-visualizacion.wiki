@@ -46,11 +46,11 @@ Cualquier miembro del equipo podrá crear una nueva incidencia. Para crearla, el
 
 Durante el proceso de creación, se deberá asignar la incidencia al responsable de la iteración funcional a la que esta pertenece. Si se trata de una incidencia de carácter general, se asignará al coordinador. Esta persona pasará a ser la __Responsable__ de la incidencia. Automáticamente, tras su creación, la incidencia tendrá asignado el estado _Nueva_.
 
-El __Responsable__ está encargado de aceptar la incidencia, si lo considera oportuno, y junto a ello, asignarle a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__. Por tanto, el __Responsable__ deberá escribir un comentario en el log de la issue con el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a _Aceptado_.
+El __Responsable__ está encargado de aceptar la incidencia, si lo considera oportuno, y junto a ello, asignarle a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__. Por tanto, el __Responsable__ deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a _Aceptado_.
 
 Cuando el __Encargado__ esté preparado para analizar la incidencia y comenzar con los cambios, cambiará el estado de la misma a _Comenzado_.
 
-El __Encargado__, una vez realizado los cambios necesarios para el cumplimiento de la incidencia, cambiará su estado a _Arreglado_. En caso de que el __Responsable__ haya tomado también el rol de __Encargado__, cuando pase la incidencia a estado _Arreglado_ deberá asignársela a un miembro diferente del equipo para que lleve a cabo el rol de __Verificador__. Además, deberá escribir un comentario en el log de la issue con el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
+El __Encargado__, una vez realizado los cambios necesarios para el cumplimiento de la incidencia, cambiará su estado a _Arreglado_. En caso de que el __Responsable__ haya tomado también el rol de __Encargado__, cuando pase la incidencia a estado _Arreglado_ deberá asignársela a un miembro diferente del equipo para que lleve a cabo el rol de __Verificador__. Además, deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
 
 Una vez la incidencia se encuentre en estado _Arreglado_, el __Verificador__, que por defecto es a su vez el __Responsable__, deberá comprobar que los cambios cumplen con los objetivos marcados. Si es así, cambiará el estado de la incidencia a _Verificado_.
 
@@ -112,7 +112,7 @@ En el repositorio existirán dos ramas de principal importancia:
  - _master_: Rama en la que se encuentra todo el código desplegable que haya superado las pruebas tanto específicas como de integración si las hubiera.  Solo el coordinador tendrá permiso para poder hacer _commit_ en esta rama.
  - _develop_: Rama común a todos los miembros donde se realizarán las pruebas de integración y específicas antes de pasar a la rama _master_. En ella se agrupan todas las iteraciones funcionales. Todos los miembros podrán hacer _commit_ en esta rama.
  
-Además, por cada iteración funcional se hará un branch a partir de la rama _develop_ que contendrá los cambios relacionados con dicha funcionalidad. Todos los miembros del equipo podrán hacer _commit_ en cada una de estas ramas, pues todos ellos podrán colaborar en las diferentes iteraciones funcionales.
+Además, por cada iteración funcional se hará un _branch_ a partir de la rama _develop_ que contendrá los cambios relacionados con dicha funcionalidad. Todos los miembros del equipo podrán hacer _commit_ en cada una de estas ramas, pues todos ellos podrán colaborar en las diferentes iteraciones funcionales.
 
 Generalmente, se realizarán _merges_ de ramas de funcionalidad a la _develop_ únicamente cuando la iteración funcional se haya implementado. No obstante, en el caso en el que otro miembro del equipo necesite ciertas funcionalidades, se podrá hacer _merge_ a la rama _develop_ incluso si la iteración no está terminada.
 
@@ -122,7 +122,7 @@ Cualquier miembro del equipo que quiera realizar _merge_ deberá notificar previ
 
 _MERGE/COMMIT A MASTER_
 
-Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las issues relacionadas (que hacen referencia a la funcionalidad) se encuentren "Verificadas" y "Cerradas".
+Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las _issues_ relacionadas (que hacen referencia a la funcionalidad) se encuentren "Verificadas" y "Cerradas".
 
 <u>Realización de _commits_ </u>
 
@@ -131,7 +131,7 @@ La realización de un _commit_ viene definida por las siguientes reglas:
 * Un _commit_ debe de contener tan solo cambios referentes a una única incidencia.
 * ~~Deberá realizarse un _commit_ cuando la incidencia relacionada se encuentre en estado Arreglado~~
 * Los mensajes de los _commit_ deben de ser al mismo tiempo cortos y descriptivos. Además, se deberá seguir la plantilla propuesta más abajo.
-* Los _commits_ deberán realizarse a la rama a la que la issue haga referencia y nunca sobre la master. En cuanto a la rama develop, solo estará permitido realizar _commit_ tras un merge con el objetivo de fusionar los cambios efectivamente o si una issue refenciase a esta rama.
+* Los _commits_ deberán realizarse a la rama a la que la _issue_ haga referencia y nunca sobre la master. En cuanto a la rama develop, solo estará permitido realizar _commit_ tras un _merge_ con el objetivo de fusionar los cambios efectivamente o si una _issue_ refenciase a esta rama.
 
 #### Plantilla para la realización de _commit_  <sup>1, 2</sup>
 _\<Tipo\> y Título:_ Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos. El campo tipo hará referencia a uno de los siguientes valores:
