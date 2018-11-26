@@ -44,17 +44,17 @@ En el equipo existirán 4 roles respecto a la gestión de código e incidencias:
 
 Cualquier miembro del equipo podrá crear una nueva incidencia. Para crearla, el miembro en cuestión deberá informar previamente al resto del equipo y, seguidamente, procederá a su creación en la herramienta de tracking. Dicho miembro, toma el rol de __Creador__.
 
-Durante el proceso de creación, se deberá asignar la incidencia al responsable de la iteración funcional a la que esta pertenece. Si se trata de una incidencia de carácter general, se asignará al coordinador. Esta persona pasará a ser la __Responsable__ de la incidencia. Automáticamente, tras su creación, la incidencia tendrá asignado el estado _Nueva_.
+Durante el proceso de creación, se deberá asignar la incidencia al responsable de la iteración funcional a la que esta pertenece. Si se trata de una incidencia de carácter general, se asignará al coordinador. Esta persona pasará a ser la __Responsable__ de la incidencia. Automáticamente, tras su creación, la incidencia tendrá asignado el estado ``Nueva``.
 
-El __Responsable__ está encargado de aceptar la incidencia, si lo considera oportuno, y junto a ello, asignarle a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__. Por tanto, el __Responsable__ deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a _Aceptado_.
+El __Responsable__ está encargado de aceptar la incidencia, si lo considera oportuno, y junto a ello, asignarle a un miembro del equipo la realización de la misma. Dicha persona será el __Encargado__. Por tanto, el __Responsable__ deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Encargado:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión. Una vez realizados estos pasos, el __Responsable__ cambiará el estado de la incidencia a ``Aceptado``.
 
-Cuando el __Encargado__ esté preparado para analizar la incidencia y comenzar con los cambios, cambiará el estado de la misma a _Comenzado_.
+Cuando el __Encargado__ esté preparado para analizar la incidencia y comenzar con los cambios, cambiará el estado de la misma a ``Comenzado``.
 
-El __Encargado__, una vez realizado los cambios necesarios para el cumplimiento de la incidencia, cambiará su estado a _Arreglado_. En caso de que el __Responsable__ haya tomado también el rol de __Encargado__, cuando pase la incidencia a estado _Arreglado_ deberá asignársela a un miembro diferente del equipo para que lleve a cabo el rol de __Verificador__. Además, deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
+El __Encargado__, una vez realizado los cambios necesarios para el cumplimiento de la incidencia, cambiará su estado a ``Arreglado``. En caso de que el __Responsable__ haya tomado también el rol de __Encargado__, cuando pase la incidencia a estado ``Arreglado`` deberá asignársela a un miembro diferente del equipo para que lleve a cabo el rol de __Verificador__. Además, deberá escribir un comentario en el _log_ de la _issue_ con el siguiente formato: "__Verificador:__ @_nickname_", donde _nickname_ se sustituirá por el nombre de usuario del miembro en cuestión.
 
-Una vez la incidencia se encuentre en estado _Arreglado_, el __Verificador__, que por defecto es a su vez el __Responsable__, deberá comprobar que los cambios cumplen con los objetivos marcados. Si es así, cambiará el estado de la incidencia a _Verificado_.
+Una vez la incidencia se encuentre en estado ``Arreglado``, el __Verificador__, que por defecto es a su vez el __Responsable__, deberá comprobar que los cambios cumplen con los objetivos marcados. Si es así, cambiará el estado de la incidencia a ``Verificado``.
 
-Por último, será el __Responsable__ el que cambie la incidencia al estado _Cerrado_, previo cierre de la misma.
+Por último, será el __Responsable__ el que cambie la incidencia al estado ``Cerrado``, previo cierre de la misma.
 
 #### Plantilla de incidencias internas
 ___Título:___  Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
@@ -122,7 +122,7 @@ Cualquier miembro del equipo que quiera realizar _merge_ deberá notificar previ
 
 _MERGE/COMMIT A MASTER_
 
-Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las _issues_ relacionadas (que hacen referencia a la funcionalidad) se encuentren "Verificadas" y "Cerradas".
+Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las _issues_ relacionadas (que hacen referencia a la funcionalidad) se encuentren en el estado ``Verificado`` y ``Cerrado``.
 
 <u>Realización de _commits_ </u>
 
