@@ -58,7 +58,7 @@ Por último, será el __Responsable__ el que cambie la incidencia al estado _Cer
 
 #### Plantilla de incidencias internas
 ___Título:___  Conciso, expresará la idea general en aproximadamente una línea. Según el siguiente orden de preferencia se usarán: participios, infinitivos y sustantivos.
-__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un commit, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al commit _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el commit. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
+__Descripción:__ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender y/o reproducir la incidencia. Cuando una incidencia esté relacionada con un _commit_, se deberá referenciar al mismo dentro de la propia incidencia usando el siguiente formato: "Vinculado al _commit_ _commitSHA_", donde _commitSHA_ hace referencia a la función SHA-1 aplicada sobre el _commit_. En el caso de que la incidencia informase sobre un bug, este campo deberá incluir los pasos para reproducir el problema, la salida esperada y la obtenida y cualquier información adicional que sea de ayuda. <sup>1</sup>
 
  \* _Línea en blanco_\*
  
@@ -109,10 +109,10 @@ En el repositorio se guardarán las pruebas, documentos, ficheros de configuraci
 
 En el repositorio existirán dos ramas de principal importancia:
 
- - _master_: Rama en la que se encuentra todo el código desplegable que haya superado las pruebas tanto específicas como de integración si las hubiera.  Solo el coordinador tendrá permiso para poder hacer commit en esta rama.
- - _develop_: Rama común a todos los miembros donde se realizarán las pruebas de integración y específicas antes de pasar a la rama _master_. En ella se agrupan todas las iteraciones funcionales. Todos los miembros podrán hacer commit en esta rama.
+ - _master_: Rama en la que se encuentra todo el código desplegable que haya superado las pruebas tanto específicas como de integración si las hubiera.  Solo el coordinador tendrá permiso para poder hacer _commit_ en esta rama.
+ - _develop_: Rama común a todos los miembros donde se realizarán las pruebas de integración y específicas antes de pasar a la rama _master_. En ella se agrupan todas las iteraciones funcionales. Todos los miembros podrán hacer _commit_ en esta rama.
  
-Además, por cada iteración funcional se hará un branch a partir de la rama _develop_ que contendrá los cambios relacionados con dicha funcionalidad. Todos los miembros del equipo podrán hacer commit en cada una de estas ramas, pues todos ellos podrán colaborar en las diferentes iteraciones funcionales.
+Además, por cada iteración funcional se hará un branch a partir de la rama _develop_ que contendrá los cambios relacionados con dicha funcionalidad. Todos los miembros del equipo podrán hacer _commit_ en cada una de estas ramas, pues todos ellos podrán colaborar en las diferentes iteraciones funcionales.
 
 Generalmente, se realizarán _merges_ de ramas de funcionalidad a la _develop_ únicamente cuando la iteración funcional se haya implementado. No obstante, en el caso en el que otro miembro del equipo necesite ciertas funcionalidades, se podrá hacer _merge_ a la rama _develop_ incluso si la iteración no está terminada.
 
@@ -124,16 +124,16 @@ _MERGE/COMMIT A MASTER_
 
 Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las issues relacionadas (que hacen referencia a la funcionalidad) se encuentren "Verificadas" y "Cerradas".
 
-<u>Realización de commits </u>
+<u>Realización de _commits_ </u>
 
-La realización de un commit viene definida por las siguientes reglas:
+La realización de un _commit_ viene definida por las siguientes reglas:
 
-* Un commit debe de contener tan solo cambios referentes a una única incidencia.
-* ~~Deberá realizarse un commit cuando la incidencia relacionada se encuentre en estado Arreglado~~
-* Los mensajes de los commit deben de ser al mismo tiempo cortos y descriptivos. Además, se deberá seguir la plantilla propuesta más abajo.
-* Los commits deberán realizarse a la rama a la que la issue haga referencia y nunca sobre la master. En cuanto a la rama develop, solo estará permitido realizar commit tras un merge con el objetivo de fusionar los cambios efectivamente o si una issue refenciase a esta rama.
+* Un _commit_ debe de contener tan solo cambios referentes a una única incidencia.
+* ~~Deberá realizarse un _commit_ cuando la incidencia relacionada se encuentre en estado Arreglado~~
+* Los mensajes de los _commit_ deben de ser al mismo tiempo cortos y descriptivos. Además, se deberá seguir la plantilla propuesta más abajo.
+* Los _commits_ deberán realizarse a la rama a la que la issue haga referencia y nunca sobre la master. En cuanto a la rama develop, solo estará permitido realizar _commit_ tras un merge con el objetivo de fusionar los cambios efectivamente o si una issue refenciase a esta rama.
 
-#### Plantilla para la realización de commit  <sup>1, 2</sup>
+#### Plantilla para la realización de _commit_  <sup>1, 2</sup>
 _\<Tipo\> y Título:_ Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos. El campo tipo hará referencia a uno de los siguientes valores:
 
  - __feat:__ Nueva funcionalidad.
@@ -144,14 +144,14 @@ _\<Tipo\> y Título:_ Breve y conciso. Expresa la idea general en una línea. Pr
  - __test:__ Añadir nuevos tests, refactorizar los existentes. Sin cambios en el código en producción.
  - __chore:__ Actualización de tareas generales. Sin cambios en el código.
 
-_Descripción:_ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender el cambio realizado. Cuando un commit esté relacionado con una incidencia abierta, señalar la misma dentro del mismo.
+_Descripción:_ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender el cambio realizado. Cuando un _commit_ esté relacionado con una incidencia abierta, señalar la misma dentro del mismo.
 
  \* _Línea en blanco_\*
  
-(Optativo) _Pie:_ Indicar las incidencias que se cierran con la realización del commit usando el prefijo "Closes" y el número de la incidencia (precedidos por "#"). En caso de referenciar a más de una se separarán sus números con comas.
+(Optativo) _Pie:_ Indicar las incidencias que se cierran con la realización del _commit_ usando el prefijo "Closes" y el número de la incidencia (precedidos por "#"). En caso de referenciar a más de una se separarán sus números con comas.
 <hr>
 
-Es importante denotar que las palabras clave _Tipo, Título, Descripción y Pie_ no deben aparecer en un mensaje real de commit. El único propósito de las mismas es el de clarificar los apartados que se deben redactar y el contenido de los mismos.
+Es importante denotar que las palabras clave _Tipo, Título, Descripción y Pie_ no deben aparecer en un mensaje real de _commit_. El único propósito de las mismas es el de clarificar los apartados que se deben redactar y el contenido de los mismos.
 
 <sup>1</sup> Esta plantilla es una versión adaptada de la que se puede encontrar en la sección _¿Cómo y cuándo hacer commit?_ del [Tema 3: Gestión del código fuente](https://hdvirtual.us.es/discovirt/index.php/s/x4R65cEHdeHrJoj#pdfviewer) (Diapositiva 57)
 <sup>2</sup> Esta plantilla contiene elementos adaptados de la guía [_Karma - Git Commit Msg_](http://karma-runner.github.io/0.10/dev/git-commit-msg.html)
