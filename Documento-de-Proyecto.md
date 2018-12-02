@@ -112,20 +112,6 @@ Durante la creación de la incidencia, esta debe asignarse a una persona. En nue
 
 El __Responsable__ se encargará de comunicar la incidencia al subsistema con el que está relacionada y posteriormente replicarla en el repositorio en común con los demás coordinadores.
 
-__PENDIENTE DE DEFINIR EL PROTOCOLO COMÚN ENTRE SUBSISTEMAS__
-
-<u>Hacia nuestro subsistema</u>
-
-Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador del equipo mediante el sistema de gestión de incidencias del repositorio en común con el resto de coordinadores.
-
-El coordinador será entonces el encargado de aceptar la incidencia y crearla en nuestro propio sistema.  Primeramente, debe informar al resto del equipo y será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido internamente en el proceso de gestión de la misma como el __Creador__.
-
-Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al responsable de la iteración funcional a la que pertenece la incidencia. Sin embargo, si la incidencia que se quiere crear es de carácter general y, por lo tanto, no pertenece a ninguna iteración funcional, se le asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
-
-__PENDIENTE DE DEFINIR EL PROTOCOLO COMÚN ENTRE SUBSISTEMAS__
-
-
-
 #### Plantilla de incidencias externas
 __[EXT] - _Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
@@ -142,6 +128,17 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
 
+<u>Hacia nuestro subsistema</u>
+
+Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador del equipo mediante el sistema de gestión de incidencias del repositorio en común con el resto de coordinadores.
+
+El coordinador será entonces el encargado de aceptar la incidencia y crearla en nuestro propio sistema.  Primeramente, debe informar al resto del equipo y será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido internamente en el proceso de gestión de la misma como el __Creador__. 
+
+La incidencia será una copia de la existente en el repositorio compartido, a la que se le aplicarán algunos cambios. Para una mejor identificación, se le agregará al título el prefijo __[EXT]__, seguido de un guión y estilado en __negrita__. En la descripción se añadirá el enlace _"[Incidencia replicada del repositorio Decide-Ganímedes]()"_, desde el cual se podrá acceder a la incidencia original y seguir así los cambios y comentarios allí expresados. Por último, al final de la descripción se añadirá el campo "__Rama:__", que hará referencia a la rama o ramas relacionadas con la incidencia externa.
+
+Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al responsable de la iteración funcional a la que pertenece la incidencia. Sin embargo, si la incidencia que se quiere crear es de carácter general y, por lo tanto, no pertenece a ninguna iteración funcional, se le asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
+
+Como norma general, internamente se seguirá el proceso propio de gestión de incidencias. Así, será totalmente posible que la copia de esta incidencia evolucione de forma independiente a la original. Las actualizaciones de la incidencia original en el repositorio común se llevarán a cabo por el coordinador del equipo, no teniendo estas que estar necesariamente ligadas a los cambios internos.
 
 ## Gestión del Código Fuente
 >Se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
