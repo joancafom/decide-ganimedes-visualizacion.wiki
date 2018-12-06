@@ -193,7 +193,7 @@ La operación _commit_ debe cumplir para con las siguientes normas:
 * Deberá realizarse a la rama a la que la _issue_ haga referencia y nunca sobre la ___master___. En cuanto a la rama ___develop___, solo estará permitido realizar _commit_ tras un _merge_ o si una _issue_ referenciase a esta rama.
 
 #### Plantilla para la realización de _commit_  <sup>1, 2</sup>
-_\<Tipo\> y Título:_ Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos. El campo tipo hará referencia a uno de los siguientes valores:
+_\<Tipo\> Título:_ Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos. El campo tipo hará referencia a uno de los siguientes valores:
 
  - __feat:__ Nueva funcionalidad.
  - __fix:__ Se ha arreglado un bug.
