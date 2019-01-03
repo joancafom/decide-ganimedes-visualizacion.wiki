@@ -48,15 +48,6 @@ Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos 
 
 Para la gestión de incidencias se usará la [herramienta de tracking](https://github.com/Eddydpyl/decide-ganimedes/issues) que provee la plataforma GitHub.
 
-##### Cambio de una incidencia a `wontfix`
-
-Un caso específico de Gestión de las Incidencias es aquel en el que una incidencia ya creada y etiquetada pasa a considerarse una incidencia que no se llevará a cabo. Solo las incidencias que estén en estado ``Nuevo``, ``Aceptado`` o ``Comenzado`` podrán ser cambiadas a `wontfix`. El protocolo a seguir para realizar este cambio es el siguiente:
-
-- La persona que tiene la última palabra a la hora de decidir el cambio de una incidencia a `wontfix` es el __Responsable__ de la misma. Por tanto, si el __Creador__ o el __Encargado__ de una incidencia consideran que esta debe cambiarse a `wontfix`, deberá comunicárselo a su responsable que será quien tome la decisión.
-- El __Encargado__ dejará constancia de los motivos del cambio a `wontfix` en el _log_ de la incidencia mediante un comentario que seguirá el siguiente formato: "__[WontFix]__ _Motivos_", donde _Motivos_ se sustituirá por una explicación suficiente de los motivos por los que la incidencia no se llevará a cabo.
-- Seguidamente, el __Encargado__ eliminará todas las etiquetas de la incidencia relativas a su prioridad y sustituirá la etiqueta de tipología por `wontfix`.
-- Por último, el __Encargado__ cambiará el estado de la incidencia directamente a ``Cerrado`` sin pasar por los estados intermedios, independientemente del estado en el que se encontrase.
-
 #### Estado
 Durante el proyecto las incidencias evolucionarán a través de una serie de estados, que nos indicarán en la situación en la que estas se encuentran. Una incidencia podrá pasar de un estado a otro si cumple con los requisitos y sigue el presente modelo. Muchos de los estados poseen reglas de automatización en la plataforma, por lo que en contadas ocasiones no será necesario gestionar las incidencias manualmente. Independientemente de esto, es siempre recomendable comprobar el estado de las incidencias, y alterarlo si fuese necesario, manualmente.
 
@@ -77,8 +68,6 @@ Durante cada proceso de gestión de una incidencia, se verán involucrados los s
 - __Responsable:__ Vela por que el proceso de gestión de la incidencia se lleve a cabo de forma correcta.
 - __Encargado:__ Lleva a cabo los cambios necesarios para solventar la incidencia.
 - __Verificador:__ Comprueba que los cambios realizados por el Encargado cumplen con los objetivos marcados. 
-
-
 
 #### Gestión de incidencias internas
 
@@ -111,6 +100,15 @@ __Rama:__ Se indica la rama relacionada con la incidencia.
 Es importante denotar que la palabra ___Título___ no debe aparecer en la propia incidencia, solo el contenido al que esta hace alusión. Sin embargo, en el caso de la __Descripción__ y la __Rama__, deberán aparecer tanto estas dos palabras clave (estiladas en __negrita__) como el contenido indicado más arriba.
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
+
+##### Cambio de una incidencia a `wontfix`
+
+Un caso específico de Gestión de las Incidencias es aquel en el que una incidencia ya creada y etiquetada pasa a considerarse una incidencia que no se llevará a cabo. Solo las incidencias que estén en estado ``Nuevo``, ``Aceptado`` o ``Comenzado`` podrán ser cambiadas a `wontfix`. El protocolo a seguir para realizar este cambio es el siguiente:
+
+- La persona que tiene la última palabra a la hora de decidir el cambio de una incidencia a `wontfix` es el __Responsable__ de la misma. Por tanto, si el __Creador__ o el __Encargado__ de una incidencia consideran que esta debe cambiarse a `wontfix`, deberá comunicárselo a su responsable que será quien tome la decisión.
+- El __Encargado__ dejará constancia de los motivos del cambio a `wontfix` en el _log_ de la incidencia mediante un comentario que seguirá el siguiente formato: "__[WontFix]__ _Motivos_", donde _Motivos_ se sustituirá por una explicación suficiente de los motivos por los que la incidencia no se llevará a cabo.
+- Seguidamente, el __Encargado__ eliminará todas las etiquetas de la incidencia relativas a su prioridad y sustituirá la etiqueta de tipología por `wontfix`.
+- Por último, el __Encargado__ cambiará el estado de la incidencia directamente a ``Cerrado`` sin pasar por los estados intermedios, independientemente del estado en el que se encontrase.
 
 #### Gestión de incidencias externas
 
