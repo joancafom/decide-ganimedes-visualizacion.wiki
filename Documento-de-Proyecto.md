@@ -48,6 +48,15 @@ Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos 
 
 Para la gestión de incidencias se usará la [herramienta de tracking](https://github.com/Eddydpyl/decide-ganimedes/issues) que provee la plataforma GitHub.
 
+##### Cambio de una incidencia a `wontfix`
+
+Un caso específico de Gestión de las Incidencias es aquel en el que una incidencia ya creada y etiquetada pasa a considerarse una incidencia que no se llevará a cabo. Solo las incidencias que estén en estado ``Nuevo``, ``Aceptado`` o ``Comenzado`` podrán ser cambiadas a `wontfix`. El protocolo a seguir para realizar este cambio es el siguiente:
+
+- La persona que tiene la última palabra a la hora de decidir el cambio de una incidencia a `wontfix` es el __Responsable__ de la misma. Por tanto, si el __Creador__ o el __Encargado__ de una incidencia consideran que esta debe cambiarse a `wontfix`, deberá comunicárselo a su responsable que será quien tome la decisión.
+- El __Encargado__ dejará constancia de los motivos del cambio a `wontfix` en el _log_ de la incidencia mediante un comentario que seguirá el siguiente formato: "__[WontFix]__ _Motivos_", donde _Motivos_ se sustituirá por una explicación suficiente de los motivos por los que la incidencia no se llevará a cabo.
+- Seguidamente, el __Encargado__ eliminará todas las etiquetas de la incidencia relativas a su prioridad y sustituirá la etiqueta de tipología por `wontfix`.
+- Por último, el __Encargado__ cambiará el estado de la incidencia directamente a ``Cerrado`` sin pasar por los estados intermedios, independientemente del estado en el que se encontrase.
+
 #### Estado
 Durante el proyecto las incidencias evolucionarán a través de una serie de estados, que nos indicarán en la situación en la que estas se encuentran. Una incidencia podrá pasar de un estado a otro si cumple con los requisitos y sigue el presente modelo. Muchos de los estados poseen reglas de automatización en la plataforma, por lo que en contadas ocasiones no será necesario gestionar las incidencias manualmente. Independientemente de esto, es siempre recomendable comprobar el estado de las incidencias, y alterarlo si fuese necesario, manualmente.
 
@@ -61,7 +70,7 @@ A continuación, se muestran los estados en los que una incidencia puede encontr
 * ``Cerrado``: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión.
 
 
-### Roles
+#### Roles
 
 Durante cada proceso de gestión de una incidencia, se verán involucrados los siguientes roles:
 - __Creador:__ Inicia la incidencia con el objetivo de generar un cambio. 
@@ -71,7 +80,7 @@ Durante cada proceso de gestión de una incidencia, se verán involucrados los s
 
 
 
-### Gestión de incidencias internas
+#### Gestión de incidencias internas
 
 Cualquier miembro del equipo puede crear una nueva incidencia. 	En primer lugar, la persona que desee crear una incidencia debe informar al resto del equipo. Será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido en el proceso de gestión de la misma como el __Creador__.
 
@@ -87,7 +96,7 @@ Una vez la incidencia se encuentre en estado ``Arreglado``, el __Verificador__, 
 
 Por último, será el __Responsable__ quien cambie las incidencias de estado ``Verificado`` a estado ``Cerrado``.
 
-#### Plantilla de incidencias internas
+##### Plantilla de incidencias internas
 ___Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
 __Descripción:__ Debe contar con un nivel de detalle suficiente como para que los miembros que no hayan creado la incidencia puedan comprenderla y/o reproducirla.
@@ -103,7 +112,7 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
 
-### Gestión de incidencias externas
+#### Gestión de incidencias externas
 
 <u>Hacia otro subsistema </u>
 
