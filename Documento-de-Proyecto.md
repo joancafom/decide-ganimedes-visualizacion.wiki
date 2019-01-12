@@ -140,11 +140,11 @@ En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual que usa 
 
 * Visual Studio Code v1.28.2 o posterior
     * Descargar desde [este](https://code.visualstudio.com/) enlace e instalarlo.
-    * Una vez instalado VSCode, descargar e instalar desde la propia _IDE_ la extensión _Python_.
+    * [Opcional] Una vez instalado VSCode, descargar e instalar desde la propia _IDE_ la extensión _Python_ y _Django_.
 
-* Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes scripts:
-    * _vcodesetup.sh:_ instala los componentes necesarios accediendo a _requirements.txt_, situado en la raíz del proyecto.
-    * _drop-database.sh:_ elimina la base de datos anterior y crea una nueva, otorgando de nuevo roles.
-    * _docker-despliegue-desarrollo.sh:_ prepara el entorno de desarrollo y lo despliega en local.
-
-* Por último, accedemos a la consola y desde la carpeta _decide_ del repositorio ejecutamos el comando _python3 manage.py runserver_.
+* Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes comandos:
+    1. Vamos al directorio donde se encuentre el repositorio y ejecutamos el comando _pip3 install -r requirements.txt_ para instalar los componentes necesarios para el desarrollo.
+    2. De nuevo ejecutamos otro comando, esta vez _pip3 install -U pylint_, un intérprete de código bastante completo. 
+    3. A continuación, nos situamos en la carpeta _decide_ y ejecutamos los comandos _python3 manage.py makemigrations_ y _python3 manage.py migrate_.
+    4. Ahora procedemos a crear un usuario con permisos de administrador. Para ello, ejecutamos en la misma localización que el paso anterior el siguiente comando: _python3 manage.py createsuperuser_. Se nos solicitarán cierto datos que deberemos proporcianar para crear este usuario.
+    5. Por último, ejecutamos el comando _python3 manage.py runserver_ para inicializar el servidor en local y poder visualizar cambios.
