@@ -2,7 +2,7 @@ El equipo de _Decide-Ganimedes-Visualización_ quedó constituido de manera ofic
 
 La fecha de comienzo del proyecto se sitúa el día __20 de Octubre de 2018__, con la preparación de las herramientas necesarias para el desarrollo por parte del coordinador.
 
-El método de Planificación y reparto de tareas queda definido y justificado en el apartado [Planificación del Proyecto](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Documento-de-Proyecto#planificaci%C3%B3n-del-proyecto). Se define aquí la imputación estimada de horas que cada miembro del equipo a obtenido al finalizar el proyecto:
+El método de Planificación y reparto de tareas queda definido y justificado en el apartado [Planificación del Proyecto](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Documento-de-Proyecto#planificaci%C3%B3n-del-proyecto). Se define aquí la imputación estimada de horas que cada miembro del equipo ha obtenido al finalizar el proyecto:
 
 # PONER LISTADO
 
