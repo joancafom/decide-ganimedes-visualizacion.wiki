@@ -32,7 +32,7 @@ Las _releases_ por su parte se pondrán bajo el sistema de control de versiones 
 
 #### Modelo de integración
 
-Se va a seguir un modelo de integracion denominado _sandwich_, en el que se conectan elementos de la interfaz gráfica con otros de las capas inferiores. Esto quiere decir que no hay necesidad de esperar a que las capas inferiores estén completamente finalizadas para poder comenzar con los cambios de las superiores. En un proyecto de carácter distribuido como este, esto es capaz de proporcionarnos una gran flexibilidad. No obstante, también incoporamos ciertas características de la integración incremental, como lo es la creación de un esqueleto funcional mediante el uso de los métodos _stub_.
+Se va a seguir un modelo de integración denominado _sandwich_, en el que se conectan elementos de la interfaz gráfica con otros de las capas inferiores. Esto quiere decir que no hay necesidad de esperar a que las capas inferiores estén completamente finalizadas para poder comenzar con los cambios de las superiores. En un proyecto de carácter distribuido como este, esto es capaz de proporcionarnos una gran flexibilidad. No obstante, también incorporamos ciertas características de la integración incremental, como lo es la creación de un esqueleto funcional mediante el uso de los métodos _stub_.
 
 #### Automatización de pruebas
 
