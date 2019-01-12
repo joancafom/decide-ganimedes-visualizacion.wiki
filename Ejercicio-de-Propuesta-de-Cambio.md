@@ -10,11 +10,11 @@ Para empezar, debemos abrir una incidencia que refleje la necesidad de un cambio
 
 ![Descripción de la incidencia](https://i.ibb.co/qj5fcPw/Issue-abierta.jpg)
 
-Una vez añadida la descripción y la rama a la que pertenece dicha incidencia, se deberá asignar al responsable de dicha iteración funcional. En este caso, será Antonio Montaño (_Reloxed_ en GitHub):
+Una vez añadida la __descripción__ y la __rama__ a la que pertenece dicha incidencia, se deberá asignar al responsable de la iteración funcional a la que haga referencia. En este caso, la _issue_ alude a las traducciones, cuyo responsable es Antonio Montaño (__@Reloxed__):
 
 ![Assignee](https://i.ibb.co/10P2c8v/Assignee.jpg)
 
-Tras esto, se le añadirá los _labels_ correspondientes a la incidencia. Para ésta, al tratarse de una mejora del proyecto, se le etiquetará como _mejora_, además de añadirle una prioridad media:
+Tras esto, se le añadirán las etiquetas de prioridad y tipo correspondientes, según establece la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#etiquetas-prioridades-y-tipos). En este caso, se le etiquetará como una _mejora_ con _prioridad:media_:
 
 ![Labels](https://i.ibb.co/Rvrg42x/Estado.jpg)
 
