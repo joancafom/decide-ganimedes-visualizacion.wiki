@@ -84,6 +84,16 @@ En cuanto a la documentación, todos los miembros serán igualmente responsables
 A continuación se detalla la lista de las incidencias de las que cada miembro ha tomado el rol de __Encargado__:
 
 #### Jose Manuel Bellido Cuesta
+
+- [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7)
+- [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10)
+- [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12)
+- [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14)
+- [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26)
+- [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33)
+- [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50)
+- [Aplicar colores predeterminados las páginas con votaciones no finalizadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/51)
+
 #### Jose Antonio Carmona Fombella
 
 - [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5)
