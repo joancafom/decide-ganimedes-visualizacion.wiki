@@ -79,7 +79,9 @@ En la práctica es totalmente posible que cualquiera de los integrantes trabaje 
 
 Debemos destacar aquí que esta asignación no se realiza de forma autoritaria, pudiendo en todo momento el potencial __Encargado__ rechazar su realización por diferentes motivos. Sin embargo, la repetida realización de esta acción no es recomendable, pues puede repercutir en un desequilibro de la carga de trabajo.
 
-A continuación se detalla la lista de las incidencias de las que cada miembro se ha hecho responsable:
+En cuanto a la documentación, todos los miembros serán igualmente responsables de su corrección y tendrán el deber de realizar los apartados de la misma. Durante el proyecto, generalmente hemos redactado los procesos y la documentación asociada durante la ejecución de las reuniones de grupo, por lo que teóricamente la implicación de todos los miembros respecto a ellos debería ser la misma.
+
+A continuación se detalla la lista de las incidencias de las que cada miembro ha tomado el rol de __Encargado__:
 
 #### Jose Manuel Bellido Cuesta
 #### Jose Antonio Carmona Fombella
@@ -101,8 +103,6 @@ A continuación se detalla la lista de las incidencias de las que cada miembro s
 #### Alicia Viñas Ordóñez
 
 La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
-
-En cuanto a la documentación, todos los miembros serán igualmente responsables de su corrección y tendrán el deber de realizar los apartados de la misma. Durante el proyecto, generalmente hemos redactado los procesos y la documentación asociada durante la ejecución de las reuniones de grupo, por lo que teóricamente la implicación de todos los miembros respecto a ellos debería ser la misma.
 
 ### Entorno de Desarrollo
 >Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
