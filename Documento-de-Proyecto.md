@@ -98,7 +98,6 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 
 - [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5)
 - [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
-- [Desarrollar fichero CSS para ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/15)
 - [Estadísiticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19)
 - [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21)
 - [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22)
