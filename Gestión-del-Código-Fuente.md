@@ -39,7 +39,7 @@ El flujo de realización de _merge_ entre las ramas ___master___ y ___develop___
 
 Con respecto a la rama ___stage___, esta restricción no será de obligado cumplimiento, pudiéndose encontrar en ella contenido sin verificar. Hacia esta rama se podrán traer cambios desde cualquiera de las principales o el repositorio compartido siempre que el coordinador lo considere necesario.
 
-### Commits
+### Guía de los commits
 
 #### Realización de _commit_
 
