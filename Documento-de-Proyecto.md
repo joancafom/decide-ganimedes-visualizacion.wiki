@@ -144,7 +144,7 @@ En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual que usa 
 
 * Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes comandos:
     1. Vamos al directorio donde se encuentre el repositorio y ejecutamos el comando _pip3 install -r requirements.txt_ para instalar los componentes necesarios para el desarrollo.
-    2. De nuevo ejecutamos otro comando, esta vez _pip3 install -U pylint_, un intérprete de código bastante completo. 
+    2. De nuevo ejecutamos otro comando, esta vez _pip3 install -U pylint_, un intérpretador de código bastante completo. 
     3. A continuación, nos situamos en la carpeta _decide_ y ejecutamos los comandos _python3 manage.py makemigrations_ y _python3 manage.py migrate_.
     4. Ahora procedemos a crear un usuario con permisos de administrador. Para ello, ejecutamos en la misma localización que el paso anterior el siguiente comando: _python3 manage.py createsuperuser_. Se nos solicitarán cierto datos que deberemos proporcianar para crear este usuario.
     5. Por último, ejecutamos el comando _python3 manage.py runserver_ para inicializar el servidor en local y poder visualizar cambios.
