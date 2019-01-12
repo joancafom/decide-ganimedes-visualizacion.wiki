@@ -102,6 +102,14 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 #### Antonio Manuel Montaño Aguilera
 #### Alicia Viñas Ordóñez
 
+- [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2)
+- [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16)
+- [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18)
+- [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20)
+- [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24)
+- [Exportar en formato .png](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/32)
+- [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34)
+
 La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
 
 ### Entorno de Desarrollo
