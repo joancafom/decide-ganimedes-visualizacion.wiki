@@ -46,7 +46,7 @@ Para ello, hemos dividido el desarrollo del proyecto en cinco sub-módulos:
 
 Para el desarrollo de la **nueva interfaz de visualización**, hemos rediseñado las vistas para votaciones no iniciadas, votaciones en curso, y votaciones finalizadas. Además, hemos añadido una nueva vista para votaciones finalizadas pero sin recuento de votos realizado. Usando el framework de [Chart.js](https://www.chartjs.org), hemos creado distintas gráficas para cada pregunta dependiendo del tipo de votación, y, dependiendo de esta, se mostrarán de una forma u otra. Haciendo uso del framework de [MaterializeCSS](https://materializecss.com), se ha rediseñado, llegando a acuerdos de parámetros de diseño con el resto de sub-sistemas, todas las vistas de visualización de votaciones, logrando así un diseño que sigue la filosofía materialize y a la vez consiguiendo una web responsive para el uso de esta en dispositivos móviles y tablets. Por otra parte, se ha añadido un selector de idiomas compartido con el resto de sub-sistemas, que da la posibilidad de mostrar las vistas en español, inglés y catalán.
 
-En el caso de el estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso [no acabado jeje]
+En el caso del estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso [no aca
 
 
 
