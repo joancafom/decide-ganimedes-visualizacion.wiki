@@ -65,6 +65,8 @@ El listado de cambios desarrollados por el equipo son los siguientes:
 ### Planificación del Proyecto
 >Se presentará la planificación del trabajo y qué tareas se han hecho. Haciendo hincapié en el reparto de tareas. Es importante que estén explícitas las iteraciones funcionales que se han realizado por parte de los miembro del equipo. Tenga muy en cuenta lo expresado en la sección 2.2.2 del [enunciado del proyecto](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) en cuánto a división de tareas. Recuerde que también entregará el diario del grupo por lo que no es necesario que aquí detalle lo que va en ese entregable.
 
+La planificación del proyecto se desarrolla dentro del marco de la asignatura, que establece la existencia de 3 _milestones_ principales. Nuestro acercamiento se basa en la identificación de diferentes grupos de cambios (conocidos como iteraciones funcionales) desde la fase más temprana del proyecto. Esto fija una línea base de modificaciones común a todos los _milestones_ desde el inicio. Así, nuestro objetivo se define como la correcta implementación de esos cambios para la entrega final.
+
 La planificación en nuestro equipo toma como base la asignación de diferentes iteraciones funcionales a los miembros. Concretamente, cada miembro será __Responsable__ de una única iteración funcional. Este hecho no limita su implementación al mismo, sino que más bien establece a la persona que debe velar por la correcta implementación y funcionamiento de cada una. A continuación se presentan las diferentes iteraciones funcionales que se han realizado, así como el miembro responsable:
 
 - __Creación de gráficas y estudio de datos para los resultados:__ Pablo Martínez Figueroa
