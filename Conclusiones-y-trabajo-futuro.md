@@ -6,7 +6,7 @@ En primer lugar, hemos aprendido a manejarnos con las distintas herramientas que
 
 En segundo lugar, hemos aprendido a desarrollar un proyecto software en un grupo numeroso que a su vez se divide en varios subgrupos con un mismo objetivo. La comunicación es esencial, además de exigir llevar un control de versiones en el que haya el menor número de problemas posible.
 
-En tercer lugar, hemos aprendido a redactar la documentación sobre la gestión de un proyecto de desarrollo de software.
+En tercer lugar, hemos aprendido a redactar la documentación sobre la gestión de un proyecto de desarrollo de software. Nos hemos percatado de la importancia de desarrollar una documentación correcta por la necesidad de tener una organización eficiente a la hora de realizar cambios en el proyecto para minimizar el número de conflictos y poder consultar el trabajo que han desarrollado los demás de forma que se entienda todo de forma rápida y clara. Por ello, es muy importante establecer unos métodos de trabajo antes de comenzar con el desarrollo del proyecto.
 
 Por último, nos gustaría plantear una serie de posibles mejoras a desarrollar en el futuro para el módulo de visualización:
 
