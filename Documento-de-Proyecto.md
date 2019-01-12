@@ -52,7 +52,14 @@ Finalmente, para la **exportación de votaciones**, hemos desarrollado dos tipos
 
 El listado de cambios desarrollados por el equipo son los siguientes:
 
-1. Creación de una vista base que contiene el menú del sub-módulo
+1. Creación de una vista base que contiene el menú del sub-módulo.
+2. Renovación del diseño de las vistas del visualizado de votaciones.
+3. Exportación de resultados de votaciones en .pdf, .csv, .json y .xml.
+4. Exportación de estadísticas de votaciones en .pdf, .csv, .json y .xml.
+5. Estudio de estadísticas para votaciones en curso.
+6. Desarrollo de gráficas para todos los tipos de votaciones finalizadas.
+7. Internacionalización del sistema en español, inglés y catalán.
+8. Creación de un listado de votaciones finalizadas.
 
 
 ### Planificación del Proyecto
