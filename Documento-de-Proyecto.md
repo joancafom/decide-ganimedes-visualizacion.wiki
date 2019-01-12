@@ -113,4 +113,16 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
 
 ### Entorno de Desarrollo
->Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
+
+En Decide-Ganímedes Visualización se ha creado una máquina virtual que usa Ubuntu 18.04.1 LTS. En ella se ha instalado las herramientas necesarias para desarrollar nuestro proyecto:
+
+* Visual Studio Code v1.28.2 y posteriores
+    * Descargar desde [este](https://code.visualstudio.com/) enlace e instalarlo.
+    * Una vez instalado VSCode, descargar e instalar desde la propia _IDE_ la extensión _Python_.
+
+* Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes scripts:
+    * _vcodesetup.sh:_ instala los componentes necesarios accediendo a _requirements.txt_, situado en la raíz del proyecto.
+    * _drop-database.sh:_ elimina la base de datos anterior y crea una nueva, otorgando de nuevo roles.
+    * _docker-despliegue-desarrollo.sh:_ prepara el entorno de desarrollo y lo despliega en local.
+
+* Por último, accedemos a la consola y desde la carpeta _decide_ del repositorio ejecutamos el comando _python3 manage.py runserver_.
