@@ -16,11 +16,11 @@ Una vez añadida la __descripción__ y la __rama__ a la que pertenece dicha inci
 
 Tras esto, se le añadirán las etiquetas de prioridad y tipo correspondientes, según establece la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#etiquetas-prioridades-y-tipos). En este caso, se le etiquetará como una _mejora_ con _prioridad:media_:
 
-![Labels](https://i.ibb.co/Rvrg42x/Estado.jpg)
+![Labels](https://i.ibb.co/gj1M0Kb/Labels.jpg)
 
 Para poder hacer un seguimiento del _Estado_ de la incidencia, también se añadirá al proyecto _Estado_:
 
-![Estado](https://i.ibb.co/gj1M0Kb/Labels.jpg)
+![Estado](https://i.ibb.co/Rvrg42x/Estado.jpg)
 
 Por último, se añade al _Milestone_ correspondiente:
 
@@ -28,7 +28,7 @@ Por último, se añade al _Milestone_ correspondiente:
 
 **Paso 2: Aceptación y comienzo de la incidencia**
 
-Al añadir esta incidencia, automáticamente su _Estado_ pasa a ser _Nuevo_. El responsable de la incidencia deberá, si procede, aceptar la incidencia pasando su _Estado_ a _Aceptado_. Tras esto, el responsable designará un encargado para que resuelva la incidencia. En este caso, el encargado será Antonio Montaño (_Reloxed_ en GitHub):
+Al añadir esta incidencia, automáticamente su _Estado_ pasa a ser _Nuevo_. El responsable de la incidencia deberá, si procede, aceptar la incidencia pasando su _Estado_ a _Aceptado_. El protocolo de la evolución del estado viene definido en la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#estado). Tras esto, el responsable designará un encargado para que resuelva la incidencia. En este caso, el encargado será Antonio Montaño (_Reloxed_ en GitHub):
 
 ![Aceptado y encargado](https://i.ibb.co/XVpc6j6/Aceptado-y-encargado.jpg)
 ![Estado](https://i.ibb.co/37WhzxR/Proyecto.jpg)
@@ -77,7 +77,7 @@ Esto añadirá los mensajes a un archivo compilado llamado _django.mo_ que será
 
 ![Traducciones correctas](https://i.ibb.co/QbmzdTK/Traduccion-Realizada.jpg)
 
-Una vez comprobado, el encargado subirá a su rama los cambios con el siguiente comando:
+Una vez comprobado, el encargado subirá a su rama los cambios, siguiendo la plantilla definida en [Guía de los commits](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente#gu%C3%ADa-de-los-commits) con el siguiente comando:
 
 ```
 $ git add . (Añade a _stage_ todos los cambios)
