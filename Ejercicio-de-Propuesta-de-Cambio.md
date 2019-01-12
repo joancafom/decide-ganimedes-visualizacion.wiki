@@ -1,12 +1,12 @@
-El ejercicio propuesto para describir el proceso a seguir a la hora de resolver una incidencia fue realizado con anterioridad, concretamente para el Milestone 2. Se ignorará la traducción del archivo ended-export.html
+El ejercicio propuesto para describir el proceso a seguir a la hora de resolver una incidencia fue realizado con anterioridad, concretamente para el _milestone_ 2. Con objeto de simplificar las demostraciones se ignorará por la traducción del archivo _ended-export.html_, tarea que en la actualidad se encuentra completada.
 
-**Ejercicio propuesto**
+## Ejercicio propuesto
 
-Se va a proceder a la internacionalización del archivo _template ended.html_, tanto al español como al catalán, de forma que cuando se cambie de idioma en la aplicación se muestren los dos lenguajes correctamente.
+El template _ended.html_ se encuentra únicamente en inglés. Se requiere proceder a la internacionalización del mismo, tanto al español como al catalán, de forma que cuando se cambie de idioma en la aplicación se muestren los dos lenguajes correctamente.
 
 **Paso 1: Abrir la incidencia correspondiente**
 
-Para empezar, debemos abrir una incidencia que describa lo que se quiere alcanzar con ésta de forma clara.
+Para empezar, debemos abrir una incidencia que refleje la necesidad de un cambio en el sistema. Esta debe ser clara y seguir el formato establecido en [Plantilla de Incidencias internas](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#plantilla-de-incidencias-internas).
 
 ![Descripción de la incidencia](https://i.ibb.co/JRVRKXG/Issue-abierta.jpg)
 
