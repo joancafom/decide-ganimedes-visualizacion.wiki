@@ -2,11 +2,11 @@
 ID de Opera: [Grupo 12](http://opera.eii.us.es/egc/public/trabajo/ver/id/117) 
 ### Miembros
 
-* Bellido Cuesta, José Manuel
-* Carmona Fombella, José Antonio
-* Martínez Figueroa, Pablo
-* Montaño Aguilera, Antonio Manuel
-* Viñas Ordóñez, Alicia
+* [Bellido Cuesta, Jose Manuel](https://github.com/josembell)
+* [Carmona Fombella, Jose Antonio](https://github.com/joancafom)
+* [Martínez Figueroa, Pablo](https://github.com/pablomf97)
+* [Montaño Aguilera, Antonio Manuel](https://github.com/Reloxed)
+* [Viñas Ordóñez, Alicia](https://github.com/aliviaord)
 
 ### Resumen - x
 > Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Un buen resumen contendrá el problema que se ha tratado, por qué es un problema importante, la solución que se ha planteado, por qué es una buena solución y algunas conclusiones del trabajo. No suele exceder los 600 caracteres.
