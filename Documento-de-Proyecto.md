@@ -83,6 +83,19 @@ A continuación se detalla la lista de las incidencias de las que cada miembro s
 
 #### Jose Manuel Bellido Cuesta
 #### Jose Antonio Carmona Fombella
+
+- [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5)
+- [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
+- [Desarrollar fichero CSS para ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/15)
+- [Estadísiticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19)
+- [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21)
+- [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22)
+- [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23)
+- [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42)
+- [Adaptar las estadísticas a los cambios de los demás módulos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/45)
+- [Adaptar cálculo estadísticas a los cambios de Auth
+](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53)
+
 #### Pablo Martínez Figueroa
 #### Antonio Manuel Montaño Aguilera
 #### Alicia Viñas Ordóñez
