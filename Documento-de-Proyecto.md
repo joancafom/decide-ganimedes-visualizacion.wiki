@@ -99,6 +99,11 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 ](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53)
 
 #### Pablo Martínez Figueroa
+- [Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17)
+- [Gráfica para PostProc:Seats](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/25)
+- [Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27)
+- [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52)
+- [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54)
 #### Antonio Manuel Montaño Aguilera
 #### Alicia Viñas Ordóñez
 
