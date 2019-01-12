@@ -16,6 +16,21 @@ Desde _Decide-Ganímedes-Visualización_ nos hemos enfrentado a la mejora de la 
 ### Introducción y contexto - x
 >Se pondrá en contexto el proyecto elegido y los aspectos fundamentales para entender el resto del documento. La introducción es como un resumen ampliado.
 
+El proyecto llevado a cabo se basa en una mejora de la parte de visualización de resultados de la plataforma _Decide_. Esto supone un reto ya que, además de incluir nuestras propias funcionalidades, para la correcta visualización de resultados se debe adaptar el visualizador a los cambios realizados en las votaciones por los demás subsistemas.
+ 
+Desde _Decide-Ganimedes-Visualización_ decidimos aceptar este reto y ponernos a disposición de los demás subsistemas, manteniendo reuniones con ellos para adaptar todos sus cambios y peticiones. Paralelamente, durante el proyecto, llevamos a cabo nuestras propias mejoras añadiendo nuevas funcionalidades que lo hicieran más atractivo y que permitiesen expandir su público, las cuales a su vez deberíamos adaptar más adelante a los cambios realizados en los demás subsistemas.
+
+Consideramos que la página de visualización de resultados es una de las más visitadas en general en lo que a una votación se refiere y, por tanto, estimamos de una gran importancia mejorar la forma en la que estos resultados se muestran. Para ello, recurrimos a un formato rápido y sencillo para comprender los resultados de una votación tan solo con un vistazo: las gráficas.
+
+Tan importante como esto es la estética general de la plataforma. Si queremos que esta plataforma llegue a más público, debemos mejorarla para que visualmente sea atractiva y cómoda de navegar. Es por ello por lo que, entre todos los subsistemas, se creó un gremio de diseño encargado de esto.
+
+De cara a la época en la que vivimos ahora, una época basada casi totalmente en datos que nos permiten un mejor entendimiento, decidimos añadir un estudio estadístico a las votaciones en curso. Esto es algo que, por ejemplo, se realiza siempre durante las elecciones. Vocales y representantes de la administración cada cierto tiempo van por cada mesa electoral preguntando por un dato de participación. En nuestro caso, el estudio estadístico realizado es mucho más detallado y rápido y se encuentra disponible en tiempo real.
+
+Decidimos a su vez contar con una descarga directa en múltiples formatos tanto de los estudios estadísticos de las votaciones en curso como de sus resultados cuando estas se encuentran finalizadas. Desde nuestro punto de vista, esto fomentaría el uso de dichos datos para que desde otras plataformas se puedan realizar análisis más en profundidad sobre ellos, ya que se incluyen los formatos de descarga básicos para el tratamiento de información. 
+
+Desde _Decide-Ganímedes _creemos también en la globalización y es por lo que decidimos que ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
+
+
 ### Descripción del Sistema - x
 >Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto descriptiva como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
