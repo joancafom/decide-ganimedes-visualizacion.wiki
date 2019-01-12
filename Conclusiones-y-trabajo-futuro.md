@@ -11,4 +11,4 @@ En tercer lugar, hemos aprendido a redactar la documentación sobre la gestión 
 Por último, nos gustaría plantear una serie de posibles mejoras a desarrollar en el futuro para el módulo de visualización:
 
 * Implementar un bot en Telegram que te permita visualizar los resultados de las votaciones realizadas.
-* Distintos tipos de gráficas según el tipo de una votación.
+* Mayor número de gráficas para una misma pregunta para poder desplegar una mayor cantidad de información gráficamente.
