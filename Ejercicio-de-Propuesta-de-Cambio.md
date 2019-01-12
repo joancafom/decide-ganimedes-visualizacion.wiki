@@ -8,7 +8,7 @@ El template _ended.html_ se encuentra únicamente en inglés. Se requiere proced
 
 Para empezar, debemos abrir una incidencia que refleje la necesidad de un cambio en el sistema. Esta debe ser clara y seguir el formato establecido en [Plantilla de Incidencias internas](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#plantilla-de-incidencias-internas).
 
-![Descripción de la incidencia](https://i.ibb.co/JRVRKXG/Issue-abierta.jpg)
+![Descripción de la incidencia](https://i.ibb.co/qj5fcPw/Issue-abierta.jpg)
 
 Una vez añadida la descripción y la rama a la que pertenece dicha incidencia, se deberá asignar al responsable de dicha iteración funcional. En este caso, será Antonio Montaño (_Reloxed_ en GitHub):
 
