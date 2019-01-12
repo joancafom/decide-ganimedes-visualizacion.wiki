@@ -46,8 +46,13 @@ Para ello, hemos dividido el desarrollo del proyecto en cinco sub-módulos:
 
 Para el desarrollo de la **nueva interfaz de visualización**, hemos rediseñado las vistas para votaciones no iniciadas, votaciones en curso, y votaciones finalizadas. Además, hemos añadido una nueva vista para votaciones finalizadas pero sin recuento de votos realizado. Usando el framework de [Chart.js](https://www.chartjs.org), hemos creado distintas gráficas para cada pregunta dependiendo del tipo de votación, y, dependiendo de esta, se mostrarán de una forma u otra. Haciendo uso del framework de [MaterializeCSS](https://materializecss.com), se ha rediseñado, llegando a acuerdos de parámetros de diseño con el resto de sub-sistemas, todas las vistas de visualización de votaciones, logrando así un diseño que sigue la filosofía materialize y a la vez consiguiendo una web responsive para el uso de esta en dispositivos móviles y tablets. Por otra parte, se ha añadido un selector de idiomas compartido con el resto de sub-sistemas, que da la posibilidad de mostrar las vistas en español, inglés y catalán.
 
-En el caso del estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso [no aca
+En el caso del estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso un panel con varias estadísticas sobre las métricas del censo de la votación, en el que se incluye, entre otros, el porcentaje de votantes dependiendo de su género y del rango de edad, el tamaño del censo... etc.
 
+Finalmente, para la **exportación de votaciones**, hemos desarrollado dos tipos de documentos a exportar. Por un lado, está la exportación de estadísticas para votaciones en curso, y por otro, exportación de resultados de votaciones finalizadas. Hemos creado cuatro tipos de exportaciones distintas: en pdf, csv, json y xml.
+
+El listado de cambios desarrollados por el equipo son los siguientes:
+
+1. Creación de una vista base que contiene el menú del sub-módulo
 
 
 ### Planificación del Proyecto
