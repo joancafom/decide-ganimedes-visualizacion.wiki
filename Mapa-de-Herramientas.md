@@ -5,6 +5,7 @@ Para el desarrollo del módulo de Visualización se ha optado por las siguientes
 * GitHub
 * Git
 * Visual Studio Code
+* Docker
 * Travis
 * Heroku
 
