@@ -53,7 +53,31 @@ En el caso del estudio de **estadísticas de votación**, hemos añadido en la v
 ### Planificación del Proyecto
 >Se presentará la planificación del trabajo y qué tareas se han hecho. Haciendo hincapié en el reparto de tareas. Es importante que estén explícitas las iteraciones funcionales que se han realizado por parte de los miembro del equipo. Tenga muy en cuenta lo expresado en la sección 2.2.2 del [enunciado del proyecto](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) en cuánto a división de tareas. Recuerde que también entregará el diario del grupo por lo que no es necesario que aquí detalle lo que va en ese entregable.
 
+La planificación en nuestro equipo toma como base la asignación de diferentes iteraciones funcionales a los miembros. Concretamente, cada miembro será __Responsable__ de una única iteración funcional. Este hecho no limita su implementación al mismo, sino que más bien establece a la persona que debe velar por la correcta implementación y funcionamiento de cada una. A continuación se presentan las diferentes iteraciones funcionales que se han realizado, así como el miembro responsable:
 
+- __Creación de gráficas y estudio de datos para los resultados:__ Pablo Martínez Figueroa
+- __Estudios estadísticos en tiempo real sobre el censo de una votación__: Jose Antonio Carmona Fombella
+- __Rediseño responsive de la interfaz de usuario:__ Jose Manuel Bellido Cuesta
+- __Traducción e internacionalización de la interfaz de usuario:__ Antonio Manuel Montaño Aguilera
+- __Exportación de estadísticas y resultados de las diferentes votaciones:__ Alicia Viñas Ordóñez
+
+En la práctica es totalmente posible que cualquiera de los integrantes trabaje en una tarea de una iteración funcional de la que no es __Responsable__. Así, los miembros con una mayor implicación en el proyecto tendrán la oportunidad de realizar un mayor número de tareas y con ello balancear la carga.
+
+ Las diferentes iteraciones funcionales pueden ser descompuestas en tareas, y estas a su vez en _incidencias_ o necesidades de cambio. El reparto de tareas ha quedado reducido entonces a la asignación de una persona para la realización de las mismas, siguiendo el proceso definido en la [Gestión de Incidencias.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#gesti%C3%B3n-de-incidencias) Esta persona toma el rol efectivo de __Encargado.__ En la práctica, la asignación de este rol por parte del __Responsable__ toma en consideración las diferentes implicaciones de los miembros. Así, previa consulta con el resto del equipo, se decide en consenso quién prefiere o necesita de la realización de una _incidencia_. 
+
+Debemos destacar aquí que esta asignación no se realiza de forma autoritaria, pudiendo en todo momento el potencial __Encargado__ rechazar su realización por diferentes motivos. Sin embargo, la repetida realización de esta acción no es recomendable, pues puede repercutir en un desequilibro de la carga de trabajo.
+
+A continuación se detalla la lista de las incidencias de las que cada miembro se ha hecho responsable:
+
+#### Jose Manuel Bellido Cuesta
+#### Jose Antonio Carmona Fombella
+#### Pablo Martínez Figueroa
+#### Antonio Manuel Montaño Aguilera
+#### Alicia Viñas Ordóñez
+
+La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
+
+En cuanto a la documentación, todos los miembros serán igualmente responsables de su corrección y tendrán el deber de realizar los apartados de la misma. Durante el proyecto, generalmente hemos redactado los procesos y la documentación asociada durante la ejecución de las reuniones de grupo, por lo que teóricamente la implicación de todos los miembros respecto a ellos debería ser la misma.
 
 ### Entorno de Desarrollo
 >Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo.
