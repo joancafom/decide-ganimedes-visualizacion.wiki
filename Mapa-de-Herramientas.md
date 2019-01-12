@@ -16,4 +16,4 @@ La gestión de la [integración continua](https://github.com/joancafom/decide-ga
 
 La herramienta [Heroku](https://www.heroku.com/), al igual que Travis, nos permite manejar aspectos del proyecto a los que GitHub no alcanza. En este caso se trata de la [gestión de despliegue](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas). Mediante una serie de parámetros y configuraciones, Heroku realiza una serie de comprobaciones, y si se cumplen ciertas condiciones, este despliega versiones del proyecto on-line de manera automatizada.
 
-//TODO terminar de redactar y extenderse un poco más
+El IDE utilizado para desarrollar es [Visual Studio Code](https://code.visualstudio.com/), una herramienta fácil de utilizar y agradable a la vista. VSCode, desarrollado por Microsoft, nos facilita la implementación de cambios gracias a funciones como Debugging o Git, además de poderse instalar de manera sencilla extensiones para facilitar más todavía la gestión del código.
