@@ -24,7 +24,7 @@ Para poder hacer un seguimiento del _Estado_ de la incidencia, también se añad
 
 ![Estado](https://i.ibb.co/gj1M0Kb/Labels.jpg)
 
-Por último, se añade al _Milestone_ correspondiente (El _Milestone_ al que se añadió fue el M2, no el M3):
+Por último, se añade al _Milestone_ correspondiente:
 
 ![Milestone](https://i.ibb.co/5cV0mKX/Milestone.jpg)
 
@@ -33,6 +33,7 @@ Por último, se añade al _Milestone_ correspondiente (El _Milestone_ al que se 
 Al añadir esta incidencia, automáticamente su _Estado_ pasa a ser _Nuevo_. El responsable de la incidencia deberá, si procede, aceptar la incidencia pasando su _Estado_ a _Aceptado_. Tras esto, el responsable designará un encargado para que resuelva la incidencia. En este caso, el encargado será Antonio Montaño (_Reloxed_ en GitHub):
 
 ![Aceptado y encargado](https://i.ibb.co/XVpc6j6/Aceptado-y-encargado.jpg)
+![Estado](https://i.ibb.co/37WhzxR/Proyecto.jpg)
 
 Cuando el encargado de la incidencia comience a resolverla, éste deberá pasar el estado de dicha incidencia a _Comenzado_. En este momento se procede a resolver la incidencia.
 
@@ -40,7 +41,9 @@ Cuando el encargado de la incidencia comience a resolverla, éste deberá pasar 
 
 Para proceder a resolver la incidencia, el encargado deberá operar en la rama asignada a la funcionalidad correspondiente, en este caso _traduccion_. Lo primero será traer los cambios que haya en la rama _develop_ para trabajar con el código lo más actualizado posible. Se hará con el siguiente comando:
 
-`$ git pull origin develop`
+```
+$ git pull origin develop
+```
 
 Cuando tenemos el proyecto actualizado, el encargado comenzará a cambiar el código necesario para resolver la incidencia. Para ello usará el entorno de desarrollo en nuestra máquina virtual Visual Studio Code. Se harán los cambios necesarios para traducir al completo el archivo _ended.html_:
 
@@ -48,14 +51,50 @@ Cuando tenemos el proyecto actualizado, el encargado comenzará a cambiar el có
 
 En este caso, se identifican todas las cadenas de caracteres y se le añade la propiedad _trans_. Por ejemplo, para traducir la cadena _Team_, se hará de la siguiente forma:
 
-`{% trans "Team" %}`
+```
+{% trans "Team" %}
+```
 
-Tras esto, se añadirán a los archivos de localización tanto de español como de catalán de la siguiente forma:
+Tras esto, se añadirán a los archivos de localización tanto de español como de catalán de la siguiente forma. Este archivo se llama _django.po_:
 
-1º: Se indica el archivo y la línea donde se encuentra dicha palabra o frase.
-2º: Se indica la _id_ del mensaje, es decir, lo que se encuentra entre las comillas en _trans_.
-3º: Se añade la traducción del mensaje.
+1. Se indica el archivo y la línea donde se encuentra dicha palabra o frase.
+2. Se indica la _id_ del mensaje, es decir, lo que se encuentra entre las comillas en _trans_.
+3. Se añade la traducción del mensaje.
 
-`#: visualizer/templates/visualizer/ended.html:36
+```
+#: visualizer/templates/visualizer/ended.html:36
 msgid: "Team"
-msgstr: "Equipo"`
+msgstr: "Equipo"
+```
+
+![Traducciones añadidas al archivo](https://i.ibb.co/YfynqrD/Django-po.jpg)
+
+Una vez añadidas, se ejecutará el siguiente comando:
+
+```
+django-admin compilemessages
+```
+
+Esto añadirá los mensajes a un archivo compilado llamado _django.mo_ que será leído por la aplicación para realizar la traducción correctamente. Como se puede comprobar, se ha realizado la traducción correctamente:
+
+![Traducciones correctas](https://i.ibb.co/QbmzdTK/Traduccion-Realizada.jpg)
+
+Una vez comprobado, el encargado subirá a su rama los cambios con el siguiente comando:
+
+```
+$ git add . (Añade a _stage_ todos los cambios)
+$ git commit -a (Esto permite editar la información del _commit_)
+$ git push
+```
+
+Además, en el _commit_ deberá referenciar la incidencia a la que está vinculado el _commit_. Por ejemplo:
+
+![Commit](https://i.ibb.co/9s4vZYS/Commit.jpg)
+
+**Paso 4: Cierre de la incidencia**
+
+Una vez resuelta la incidencia, el encargado la pasa a _Estado Arreglado_ en el proyecto. Tras esto, como en este caso el responsable de la incidencia es el encargado de la misma, deberá asignar a alguien para que verifique que se ha cumplido el objetivo marcado al abrirse. Jose Antonio Carmona (_joancafom_ en GitHub) será el verificador en este caso:
+
+![Verificador](https://i.ibb.co/RNTFPJf/Verificador.jpg)
+
+El verificador, una vez que comprueba que el objetivo se ha cumplido, pasará el _Estado_ a _Verificado_, faltando solo que el responsable de la incidencia la pase a _Cerrado_ y cierre la incidencia.
