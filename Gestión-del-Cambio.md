@@ -4,9 +4,9 @@
 
 >Cuando una incidencia esté relacionada con un  _commit_, señalar el  _commit_  dentro de la propia incidencia y viceversa.
 
-### Gestión de incidencias
+## Gestión de incidencias
 
-#### Etiquetas: prioridades y tipos
+### Etiquetas: prioridades y tipos
 Se establecerán diferentes tipos de etiquetas con el objetivo de categorizar las incidencias y tener un acceso más rápido y ordenado a las mismas. 
 Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos clases:
 
@@ -20,7 +20,7 @@ Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos 
 
 Para la gestión de incidencias se usará la [herramienta de tracking](https://github.com/Eddydpyl/decide-ganimedes/issues) que provee la plataforma GitHub.
 
-#### Estado
+### Estado
 Durante el proyecto las incidencias evolucionarán a través de una serie de estados, que nos indicarán en la situación en la que estas se encuentran. Una incidencia podrá pasar de un estado a otro si cumple con los requisitos y sigue el presente modelo. Muchos de los estados poseen reglas de automatización en la plataforma, por lo que en contadas ocasiones no será necesario gestionar las incidencias manualmente. Independientemente de esto, es siempre recomendable comprobar el estado de las incidencias, y alterarlo si fuese necesario, manualmente.
 
 A continuación, se muestran los estados en los que una incidencia puede encontrarse:
@@ -33,7 +33,7 @@ A continuación, se muestran los estados en los que una incidencia puede encontr
 * ``Cerrado``: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión.
 
 
-#### Roles
+### Roles
 
 Durante cada proceso de gestión de una incidencia, se verán involucrados los siguientes roles:
 - __Creador:__ Inicia la incidencia con el objetivo de generar un cambio. 
@@ -41,7 +41,7 @@ Durante cada proceso de gestión de una incidencia, se verán involucrados los s
 - __Encargado:__ Lleva a cabo los cambios necesarios para solventar la incidencia.
 - __Verificador:__ Comprueba que los cambios realizados por el Encargado cumplen con los objetivos marcados. 
 
-#### Gestión de incidencias internas
+### Gestión de incidencias internas
 
 Cualquier miembro del equipo puede crear una nueva incidencia. 	En primer lugar, la persona que desee crear una incidencia debe informar al resto del equipo. Será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido en el proceso de gestión de la misma como el __Creador__.
 
@@ -57,7 +57,7 @@ Una vez la incidencia se encuentre en estado ``Arreglado``, el __Verificador__, 
 
 Por último, será el __Responsable__ quien cambie las incidencias de estado ``Verificado`` a estado ``Cerrado``.
 
-##### Plantilla de incidencias internas
+#### Plantilla de incidencias internas
 ___Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
 __Descripción:__ Debe contar con un nivel de detalle suficiente como para que los miembros que no hayan creado la incidencia puedan comprenderla y/o reproducirla.
@@ -73,7 +73,7 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
 
-##### Cambio de una incidencia a `wontfix`
+#### Cambio de una incidencia a `wontfix`
 
 Un caso específico de Gestión de las Incidencias es aquel en el que una incidencia ya creada y etiquetada pasa a considerarse una incidencia que no se llevará a cabo. Solo las incidencias que estén en estado ``Nuevo``, ``Aceptado`` o ``Comenzado`` podrán ser cambiadas a `wontfix`. El protocolo a seguir para realizar este cambio es el siguiente:
 
@@ -84,7 +84,7 @@ Un caso específico de Gestión de las Incidencias es aquel en el que una incide
 
 #### Gestión de incidencias externas
 
-<u>Hacia otro subsistema </u>
+##### Hacia otro subsistema
 
 Cualquier miembro del equipo puede crear una nueva incidencia relacionada con otro subsistema. En primer lugar, la persona que desee crear una incidencia debe informar al resto del equipo. Será solo entonces cuando podrá proceder a la creación de la incidencia en la herramienta de gestión. El miembro del equipo que crea la incidencia es conocido internamente en el proceso de gestión de la misma como el __Creador__.
 
@@ -92,7 +92,7 @@ Durante la creación de la incidencia, esta debe asignarse a una persona. En nue
 
 El __Responsable__ se encargará de comunicar la incidencia al subsistema con el que está relacionada y posteriormente replicarla en el repositorio en común con los demás coordinadores.
 
-#### Plantilla de incidencias externas
+### Plantilla de incidencias externas
 __[EXT] - _Título:___  Debe ser conciso y expresar la idea general de la incidencia en aproximadamente una línea. En su redacción, se seguirá el siguiente orden de preferencia: participios, infinitivos y sustantivos.
 
 __Descripción:__ Debe contar con un nivel de detalle suficiente como para que los miembros que no hayan creado la incidencia puedan comprenderla y/o reproducirla.
@@ -108,7 +108,7 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
 
-<u>Hacia nuestro subsistema</u>
+#### Hacia nuestro subsistema
 
 Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador del equipo mediante el sistema de gestión de incidencias del repositorio en común con el resto de coordinadores.
 
