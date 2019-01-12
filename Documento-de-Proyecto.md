@@ -136,9 +136,9 @@ La imputación de horas de cada una de ellas puede consultarse en el [Diario de 
 
 ### Entorno de Desarrollo
 
-En Decide-Ganímedes Visualización se ha creado una máquina virtual que usa Ubuntu 18.04.1 LTS. En ella se ha instalado las herramientas necesarias para desarrollar nuestro proyecto:
+En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual que usa Ubuntu 18.04.1 LTS. Todo el equipo ha trabajado sobre una copia de dicha máquina. En ella se han instalado las herramientas necesarias para desarrollar nuestro proyecto:
 
-* Visual Studio Code v1.28.2 y posteriores
+* Visual Studio Code v1.28.2 o posterior
     * Descargar desde [este](https://code.visualstudio.com/) enlace e instalarlo.
     * Una vez instalado VSCode, descargar e instalar desde la propia _IDE_ la extensión _Python_.
 
