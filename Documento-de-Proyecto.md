@@ -115,9 +115,15 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - [Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27)
 - [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52)
 - [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54)
-#### Antonio Manuel Montaño Aguilera
-#### Alicia Viñas Ordóñez
 
+#### Antonio Manuel Montaño Aguilera
+- [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13)
+- [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38)
+- [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39)
+- [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49)
+- [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8)
+
+#### Alicia Viñas Ordóñez
 - [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2)
 - [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16)
 - [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18)
