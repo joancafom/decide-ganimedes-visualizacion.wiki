@@ -56,6 +56,6 @@ Tras esto, se añadirán a los archivos de localización tanto de español como 
 2º: Se indica la _id_ del mensaje, es decir, lo que se encuentra entre las comillas en _trans_.
 3º: Se añade la traducción del mensaje.
 
-'#: visualizer/templates/visualizer/ended.html:36
+`#: visualizer/templates/visualizer/ended.html:36
 msgid: "Team"
 msgstr: "Equipo"`
