@@ -2,6 +2,8 @@
 
 [Documento de Proyecto](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Documento-de-Proyecto)
 
+[Diario de Equipo](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
+
 [Gestión del Cambio](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio)
 
 [Gestión del Código Fuente](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente)
