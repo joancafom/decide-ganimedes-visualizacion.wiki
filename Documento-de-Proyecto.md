@@ -28,7 +28,7 @@ De cara a la época en la que vivimos ahora, una época basada casi totalmente e
 
 Decidimos a su vez contar con una descarga directa en múltiples formatos tanto de los estudios estadísticos de las votaciones en curso como de sus resultados cuando estas se encuentran finalizadas. Desde nuestro punto de vista, esto fomentaría el uso de dichos datos para que desde otras plataformas se puedan realizar análisis más en profundidad sobre ellos, ya que se incluyen los formatos de descarga básicos para el tratamiento de información. 
 
-Desde _Decide-Ganímedes _creemos también en la globalización y es por lo que decidimos que ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
+Desde _Decide-Ganímedes_ creemos también en la globalización y es por lo que decidimos que ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
 
 
 ### Descripción del Sistema - x
