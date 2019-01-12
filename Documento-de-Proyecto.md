@@ -11,7 +11,7 @@ ID de Opera: [Grupo 12](http://opera.eii.us.es/egc/public/trabajo/ver/id/117)
 ### Resumen - x
 > Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Un buen resumen contendrá el problema que se ha tratado, por qué es un problema importante, la solución que se ha planteado, por qué es una buena solución y algunas conclusiones del trabajo. No suele exceder los 600 caracteres.
 
-Desde _Decide-Ganímedes-Visualización_ nos hemos enfrentado a la mejora de la visualización de resultados de votaciones de la plataforma _Decide_. Para ello, hemos añadido nuevas funcionalidades y mejorado algunas de las existentes. Estas funcionalidades potencian las posibilidades de éxito de esta plataforma ya que se centran en atraer a más personas al uso de la plataforma. Hemos desarrollado una representación gráfica de los resultados y mejorado su estética, hemos añadido un estudio estadístico de resultados para votaciones en curso y la posibilidad de su descarga en distintos formatos. Además, se ha añadido soporte para múltiples idiomas, permitiendo la internacionalización de la plataforma. Todo esto no hubiese sido posible sin la coordinación con los demás subsistemas de _Decide-Ganímedes_. 
+Desde _Decide-Ganímedes-Visualización_ nos hemos enfrentado a la mejora de la visualización de resultados de votaciones de la plataforma _Decide_. Para ello, hemos añadido nuevas funcionalidades y mejorado algunas de las existentes. Estas funcionalidades potencian las posibilidades de éxito de esta plataforma ya que se centran en atraer a más personas al uso de la misma. Hemos desarrollado una representación gráfica de los resultados y mejorado su estética, hemos añadido un estudio estadístico de resultados para votaciones en curso y la posibilidad de su descarga en distintos formatos. Además, se ha añadido soporte para múltiples idiomas, permitiendo la internacionalización de la plataforma. Todo esto no hubiese sido posible sin la coordinación con los demás subsistemas de _Decide-Ganímedes_. 
 
 ### Introducción y contexto - x
 >Se pondrá en contexto el proyecto elegido y los aspectos fundamentales para entender el resto del documento. La introducción es como un resumen ampliado.
@@ -28,7 +28,7 @@ De cara a la época en la que vivimos ahora, una época basada casi totalmente e
 
 Decidimos a su vez contar con una descarga directa en múltiples formatos tanto de los estudios estadísticos de las votaciones en curso como de sus resultados cuando estas se encuentran finalizadas. Desde nuestro punto de vista, esto fomentaría el uso de dichos datos para que desde otras plataformas se puedan realizar análisis más en profundidad sobre ellos, ya que se incluyen los formatos de descarga básicos para el tratamiento de información. 
 
-Desde _Decide-Ganímedes_ creemos también en la globalización y es por lo que decidimos que ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
+Desde _Decide-Ganímedes_ creemos también en la globalización y es por lo que decidimos ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
 
 
 ### Descripción del Sistema - x
