@@ -3,7 +3,7 @@ ID de Opera: [Grupo 12](http://opera.eii.us.es/egc/public/trabajo/ver/id/117)
 ### Miembros
 
 * [Bellido Cuesta, Jose Manuel](https://github.com/josembell)
-* [Carmona Fombella, Jose Antonio](https://github.com/joancafom)
+* __[Carmona Fombella, Jose Antonio](https://github.com/joancafom)__
 * [Martínez Figueroa, Pablo](https://github.com/pablomf97)
 * [Montaño Aguilera, Antonio Manuel](https://github.com/Reloxed)
 * [Viñas Ordóñez, Alicia](https://github.com/aliviaord)
