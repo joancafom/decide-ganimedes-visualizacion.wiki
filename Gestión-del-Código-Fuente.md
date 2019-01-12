@@ -65,9 +65,17 @@ _Descripción:_ Debe contar con un nivel de detalle suficiente como para que los
  \* _Línea en blanco_\*
  
 (Optativo) _Pie:_ Indicar las _issues_ que se cierran con la realización del _commit_ usando el prefijo "Closes" y el número de la incidencia (precedido por "#"). En caso de referenciar a más de una, se separarán sus números con comas.
+
+Ejemplo 1: [<feat> Exportación de resultados a JSON](https://github.com/joancafom/decide-ganimedes-visualizacion/commit/e01fd7f0c1286574c53ffcf62b2d34936b219ceb)
+
+Ejemplo 2: [<fix> Cómputo distribución etaria](https://github.com/joancafom/decide-ganimedes-visualizacion/commit/1fcf381c8c8ddd18619121f8e34b7fd473648772)
+
+Ejemplo 3: [<style> Cambiado el color del estilado de votaciones on going](https://github.com/joancafom/decide-ganimedes-visualizacion/commit/894830212411fda118993890b86d369f431b7492)
+
 <hr>
 
 Es importante denotar que las palabras clave _Tipo, Título, Descripción y Pie_ no deben aparecer en un mensaje real de _commit_. El único propósito de las mismas es el de clarificar los apartados que se deben redactar y el contenido de los mismos.
+
 
 <sup>1</sup> Esta plantilla es una versión adaptada de la que se puede encontrar en la sección _¿Cómo y cuándo hacer commit?_ del [Tema 3: Gestión del código fuente](https://hdvirtual.us.es/discovirt/index.php/s/x4R65cEHdeHrJoj#pdfviewer) (Diapositiva 57)
 <sup>2</sup> Esta plantilla contiene elementos adaptados de la guía [_Karma - Git Commit Msg_](http://karma-runner.github.io/0.10/dev/git-commit-msg.html)
