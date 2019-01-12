@@ -20,7 +20,7 @@ Además de las mencionadas anteriormente, existirá una rama por cada iteración
 
 Cualquier miembro del equipo que quiera realizar _merge_ deberá notificar previamente al resto del equipo, y deberá ajustarse a las condiciones definidas a continuación:
 
-<u>Ramas de acceso no restringido</u>
+* ##### Ramas de acceso no restringido
 
 Generalmente, se realizará _merge_ desde una rama de funcionalidad a la rama ___develop___ únicamente cuando la iteración funcional a la que esta hace referencia haya sido implementada con éxito. No obstante, existen ciertas excepciones a la anterior regla:
 
@@ -31,15 +31,13 @@ En ambos casos, se deberá comprobar con anterioridad que no existen errores que
 
 Respecto a la realización de _merge_ desde la rama ___develop___ a las funcionales, los miembros podrán traer los cambios siempre y cuando se requiera de una funcionalidad existente en esta última.
 
-<u>Ramas de acceso restringido</u>
+* ##### Ramas de acceso restringido
 
 La realización de operaciones en las que intervengan las ramas ___master___ y/o ___stage___ son competencia única del coordinador del equipo.
 
 El flujo de realización de _merge_ entre las ramas ___master___ y ___develop___ solamente deberá ocurrir cuando los tests hayan sido superados en la rama origen. Esto es, sin importar el sentido de realización de la operación, se deberán superar todos los tests tanto específicos como de integración si los hubiese. Es más, cualquier _merge_ hacia la rama ___master___ deberá haber sido testeado previa consolidación del mismo. 
 
 Con respecto a la rama ___stage___, esta restricción no será de obligado cumplimiento, pudiéndose encontrar en ella contenido sin verificar. Hacia esta rama se podrán traer cambios desde cualquiera de las principales o el repositorio compartido siempre que el coordinador lo considere necesario.
-
-~~Al hacer referencia a una iteración funcional, las ramas del repositorio serán cerradas cuando esta se considere implementada. Es decir, se procederá al cierre de una rama previo _merge_ con la principal cuando las _issues_ relacionadas (que hacen referencia a la funcionalidad) se encuentren en el estado ``Verificado`` y ``Cerrado``.~~
 
 #### Realización de _commit_
 
