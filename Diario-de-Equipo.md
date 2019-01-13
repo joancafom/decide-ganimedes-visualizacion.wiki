@@ -19,6 +19,7 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 - __(V)__ [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
 - __(E)__ [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 480 min
 - __(E)__ [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7): 90 min
+- __(V)__ [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54): 15 min
 
 
 #### Jose Antonio Carmona Fombella
