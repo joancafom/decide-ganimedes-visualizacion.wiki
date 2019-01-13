@@ -1,4 +1,5 @@
 ![Mapa de herramientas](https://i.ibb.co/QKsvhnS/Mapa-de-herramientas-EGC.png)
+
 _Figura 1: Mapa de herramientas_
 
 Para el desarrollo del módulo de Visualización se ha optado por las siguientes herramientas:
