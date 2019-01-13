@@ -1,10 +1,8 @@
-### Resumen - x
-> Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Un buen resumen contendrá el problema que se ha tratado, por qué es un problema importante, la solución que se ha planteado, por qué es una buena solución y algunas conclusiones del trabajo. No suele exceder los 600 caracteres.
+### Resumen
 
 Desde _Decide-Ganímedes-Visualización_ nos hemos enfrentado a la mejora de la visualización de resultados de votaciones de la plataforma _Decide_. Para ello, hemos añadido nuevas funcionalidades y mejorado algunas de las existentes. Estas funcionalidades potencian las posibilidades de éxito de esta plataforma ya que se centran en atraer a más personas al uso de la misma. Hemos desarrollado una representación gráfica de los resultados y mejorado su estética, hemos añadido un estudio estadístico de resultados para votaciones en curso y la posibilidad de su descarga en distintos formatos. Además, se ha añadido soporte para múltiples idiomas, permitiendo la internacionalización de la plataforma. Todo esto no hubiese sido posible sin la coordinación con los demás subsistemas de _Decide-Ganímedes_. 
 
-### Introducción y contexto - x
->Se pondrá en contexto el proyecto elegido y los aspectos fundamentales para entender el resto del documento. La introducción es como un resumen ampliado.
+### Introducción y contexto
 
 El proyecto llevado a cabo se basa en una mejora de la parte de visualización de resultados de la plataforma _Decide_. Esto supone un reto ya que, además de incluir nuestras propias funcionalidades, para la correcta visualización de resultados se debe adaptar el visualizador a los cambios realizados en las votaciones por los demás subsistemas.
  
@@ -21,12 +19,11 @@ Decidimos a su vez contar con una descarga directa en múltiples formatos tanto 
 Desde _Decide-Ganímedes_ creemos también en la globalización y es por lo que decidimos ampliar las fronteras lingüísticas. Para expandir e internacionalizar nuestra plataforma, se creó un gremio de traducción el cual ha velado porque todo esto se pusiera en marcha.
 
 
-### Descripción del Sistema - x
->Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto descriptiva como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+### Descripción del Sistema 
 
 Las principales novedades que se han llevado a cabo por el equipo de Decide-Ganímedes-Visualización son: el desarrollo de una **nueva interfaz de visualización**, el estudio de **estadísticas** sobre votaciones y la funcionalidad de **exportar resultados**.
 
-Para ello, hemos dividido el desarrollo del proyecto en cinco sub-módulos:
+Para ello, hemos dividido el desarrollo del proyecto en cinco apartados:
 
 * **Gráficas**: Encargado del desarrollo de gráficas para la visualización de resultados de votaciones.
 * **Responsive**: Encargado del diseño general del sub-sistema de Ganímedes-Visualización.
@@ -34,9 +31,9 @@ Para ello, hemos dividido el desarrollo del proyecto en cinco sub-módulos:
 * **Estadísticas**: Encargado del estudio de estadísticas sobre métricas de las votaciones.
 * **Traducción**: Encargado de la internacionalización del sub-sistema de Ganímedes-Visualización en diferentes idiomas.
 
-Para el desarrollo de la **nueva interfaz de visualización**, hemos rediseñado las vistas para votaciones no iniciadas, votaciones en curso, y votaciones finalizadas. Además, hemos añadido una nueva vista para votaciones finalizadas pero sin recuento de votos realizado. Usando el framework de [Chart.js](https://www.chartjs.org), hemos creado distintas gráficas para cada pregunta dependiendo del tipo de votación, y, dependiendo de esta, se mostrarán de una forma u otra. Haciendo uso del framework de [MaterializeCSS](https://materializecss.com), se ha rediseñado, llegando a acuerdos de parámetros de diseño con el resto de sub-sistemas, todas las vistas de visualización de votaciones, logrando así un diseño que sigue la filosofía materialize y a la vez consiguiendo una web responsive para el uso de esta en dispositivos móviles y tablets. Por otra parte, se ha añadido un selector de idiomas compartido con el resto de sub-sistemas, que da la posibilidad de mostrar las vistas en español, inglés y catalán.
+Para el desarrollo de la **nueva interfaz de visualización**, hemos rediseñado las vistas para votaciones no iniciadas, votaciones en curso, y votaciones finalizadas. Además, hemos añadido una nueva vista para votaciones finalizadas pero sin recuento de votos realizado. Usando el framework de [Chart.js](https://www.chartjs.org), hemos creado distintas gráficas para cada pregunta dependiendo del tipo de votación, y, dependiendo de esta, se mostrarán de una forma u otra. Haciendo uso del framework de [MaterializeCSS](https://materializecss.com) se han rediseñado, llegando a acuerdos de parámetros de diseño con el resto de sub-sistemas, todas las vistas de visualización de votaciones, logrando así un diseño que sigue la filosofía materialize y a la vez consiguiendo una web responsive para el uso de esta en dispositivos móviles y tablets. Por otra parte, se ha añadido un selector de idiomas compartido con el resto de sub-sistemas, que da la posibilidad de mostrar las vistas en español, inglés y catalán.
 
-En el caso del estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso un panel con varias estadísticas sobre las métricas del censo de la votación, en el que se incluye, entre otros, el porcentaje de votantes dependiendo de su género y del rango de edad, el tamaño del censo... etc.
+En el caso del estudio de **estadísticas de votación**, hemos añadido en la vista de votaciones en curso un panel con varias estadísticas sobre las métricas del censo de la votación, en el que se incluye, entre otros, el porcentaje de votantes dependiendo de su género y del rango de edad o el tamaño del censo.
 
 Finalmente, para la **exportación de votaciones**, hemos desarrollado dos tipos de documentos a exportar. Por un lado, está la exportación de estadísticas para votaciones en curso, y por otro, exportación de resultados de votaciones finalizadas. Hemos creado cuatro tipos de exportaciones distintas: en pdf, csv, json y xml.
 
@@ -46,14 +43,15 @@ El listado de cambios desarrollados por el equipo son los siguientes:
 2. Renovación del diseño de las vistas del visualizado de votaciones.
 3. Exportación de resultados de votaciones en .pdf, .csv, .json y .xml.
 4. Exportación de estadísticas de votaciones en .pdf, .csv, .json y .xml.
-5. Estudio de estadísticas para votaciones en curso.
-6. Desarrollo de gráficas para todos los tipos de votaciones finalizadas.
-7. Internacionalización del sistema en español, inglés y catalán.
-8. Creación de un listado de votaciones finalizadas.
+5. Estudio de estadísticas para votaciones en curso mediante el uso de llamadas APIs a otros módulos.
+6. Implementación de una caché para las estadísticas.
+7. Desarrollo de gráficas para todos los tipos de votaciones finalizadas y sus postprocesados.
+8. Soporte para la visualización de resultados en votaciones con múltiples preguntas.
+9. Internacionalización del sistema en español, inglés y catalán.
+10. Creación de un listado de votaciones finalizadas.
 
 
 ### Planificación del Proyecto
->Se presentará la planificación del trabajo y qué tareas se han hecho. Haciendo hincapié en el reparto de tareas. Es importante que estén explícitas las iteraciones funcionales que se han realizado por parte de los miembro del equipo. Tenga muy en cuenta lo expresado en la sección 2.2.2 del [enunciado del proyecto](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) en cuánto a división de tareas. Recuerde que también entregará el diario del grupo por lo que no es necesario que aquí detalle lo que va en ese entregable.
 
 La planificación del proyecto se desarrolla dentro del marco de la asignatura, que establece la existencia de 3 _milestones_ principales. Nuestro acercamiento se basa en la identificación de diferentes grupos de cambios (conocidos como iteraciones funcionales) desde la fase más temprana del proyecto. Esto fija una línea base de modificaciones común a todos los _milestones_ desde el inicio. Así, nuestro objetivo se define como la correcta implementación de esos cambios para la entrega final.
 
