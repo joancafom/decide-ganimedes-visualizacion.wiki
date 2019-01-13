@@ -64,7 +64,7 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(E)__ [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39): 150 min
 - __(E)__ [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49): 15 min
 - __(E)__ [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55): 30 min
-- __(E)__ [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8): 210 min
+- __(E)__ [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8): ~~210 min~~ (suma de las issues [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38) y [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39))
 - __(V)__ [Estadísticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19): 20 min
 
 #### Alicia Viñas Ordóñez
