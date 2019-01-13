@@ -114,4 +114,4 @@ En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual basada e
     
     6. Por último, ejecutamos el comando ```$python3 manage.py runserver ``` para inicializar el servidor en local y poder visualizar cambios.
 
-Nota: Este proceso de configuración y puesta a punto en la práctica ha sido simplificado mediante el uso de unos _Scripts_ de producción propia y __especialemente diseñados para nuestra máquina.__ Se pueden consultar estos _Scripts_ que se encuentran en el mismo _.zip_ que el archivo _local_settings.py_ en el siguiente [enlace](https://www.dropbox.com/s/mhidqdoomj82c2a/GanimedesVisualizacionConfiguracion.zip?dl=0).
+Nota: Este proceso de configuración y puesta a punto en la práctica ha sido simplificado mediante el uso de unos _Scripts_ de producción propia y __especialmente diseñados para nuestra máquina.__ Se pueden consultar estos _Scripts_ que se encuentran en el mismo _.zip_ que el archivo _local_settings.py_ en el siguiente [enlace](https://www.dropbox.com/s/mhidqdoomj82c2a/GanimedesVisualizacionConfiguracion.zip?dl=0).
