@@ -86,6 +86,15 @@ En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual basada e
 * _Venv_ de _Python_, que proporciona la posibilidad de crear entornos virtuales
 	* ``` $ apt-get install python3-venv ```
 
+* Base de datos PostgreSQL
+    * Instalar utilizando el comando ```apt-get install postgresql```.
+    * Una vez instalado creamos la base de datos utiizando los siguientes comandos:
+    ```
+    sudo su - postgres
+    psql -c "create user decide with password 'decide'"
+    psql -c "create database decide owner decide"
+    ```
+
 * Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes comandos:
 
     1. Vamos al directorio donde se encuentre el repositorio (_/Documentos/decide-ganimedes-visualizacion_) y ejecutamos los siguientes comandos para crear un entorno virtual e instalar los componentes necesarios para el desarrollo.
