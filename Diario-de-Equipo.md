@@ -36,7 +36,7 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(V)__ -  [Estadísiticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20): 45 min
 -  __(E)__ - [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21): 340 min
 -  __(E)__ - [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22): 120 min
--  __(E)__ - [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23): 120 min
+-  __(E)__ - [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23): 390 min
 -  __(V)__ - [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34): 15 min
 -  __(V)__ - [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38): 10 min
 -  __(V)__ - [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39): 10 min
@@ -72,12 +72,12 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 
 #### Alicia Viñas Ordóñez
 - __(V)__ [Implementar CI con Travis](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/1): 10 min
-- __(E)__ [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2): 420 min
+- __(E)__ [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2): 360 min
 - __(V)__ [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5): 30 min
 - __(V)__ [[EXT] - Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 30 min
 - __(V)__ [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14): 15 min
 - __(E)__ [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16): 90 min
-- __(E)__ [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18): 510 min
+- __(E)__ [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18): 450 min
 - __(E)__ [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20): 150 min
 - __(V)__ [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21): 30 min
 - __(V)__ [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23): 90 min
@@ -125,10 +125,10 @@ Seguidamente, se muestra una tabla resumen con la imputación de horas por cada 
 | Miembro  |  Tiempo Incidencias  |  Tiempo Reuniones e hitos  | Total  |
 |---|:---:|:---:|:---:|
 |  Jose Manuel Bellido Cuesta  |  1270 min |  920 min | 2190 min = 36h 30min|
-|  Jose Antonio Carmona Fombella  | 1265 min |  1595 min  | 2860 min = 47h 40min |
+|  Jose Antonio Carmona Fombella  | 1535 min |  1595 min  | 3130 min = 52h 10min |
 |  Pablo Martínez Figueroa  |  415 min |  890 min  | 1305 min = 21h 45min  |
 |  Antonio Manuel Montaño Aguilera  | 425 min  |  235min | 660 min = 11h  |
-|  Alicia Viñas Ordóñez  | 1855 min  |  1055 min | 2910 min = 48h 30min  |
+|  Alicia Viñas Ordóñez  | 1735 min  |  1055 min | 2790 min = 46h 30min  |
 
 Con las evidencias anteriormente expuestas acordamos la puntuación de la implicación de los diferentes miembros en las siguientes:
 
