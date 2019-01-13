@@ -55,11 +55,13 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54)
 
 #### Antonio Manuel Montaño Aguilera
-- [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13)
-- [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38)
-- [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39)
-- [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49)
-- [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8)
+- __(E)__ [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13): 150 min
+- __(E)__ [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38): 90 min
+- __(E)__ [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39): 150 min
+- __(E)__ [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49): 15 min
+- __(E)__ [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55): 30 min
+- __(E)__ [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8): 270 min
+- __(V)__ [Estadísticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19): 20 min
 
 #### Alicia Viñas Ordóñez
 - __(V)__ [Implementar CI con Travis](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/1): 10 min
