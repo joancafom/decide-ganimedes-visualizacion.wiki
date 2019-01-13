@@ -1,5 +1,7 @@
 ### Índice
 
+[Portada](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Portada)
+
 [Documento de Proyecto](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Documento-de-Proyecto)
 
 [Diario de Equipo](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
