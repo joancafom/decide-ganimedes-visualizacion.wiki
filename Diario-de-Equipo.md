@@ -48,11 +48,12 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 -  __(V)__ - [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55): 10 min
 
 #### Pablo Martínez Figueroa
-- [Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17)
-- [Gráfica para PostProc:Seats](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/25)
-- [Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27)
-- [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52)
-- [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54)
+- __(E)__[Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17): 120 min
+- __(E)__[Gráfica para PostProc:Seats](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/25): 60 min
+- __(E)__[Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27): 45 min
+- __(E)__[Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52): 90 min
+- __(E)__[Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54): 15 min
+- __(V)__[Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50): 15 min
 
 #### Antonio Manuel Montaño Aguilera
 - __(E)__ [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13): 150 min
