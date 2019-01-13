@@ -58,13 +58,15 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(E)__ - [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52): 90 min
 - __(E)__ - [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54): 15 min
 
+> Además se le asignó a este miembro el rol de _Secretario_, cuyas funciones (como el registro del diario del equipo) le han llevado una cantidad de 30 minutos
+
 #### Antonio Manuel Montaño Aguilera
 - __(E)__ [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13): 150 min
 - __(E)__ [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38): 60 min
 - __(E)__ [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39): 150 min
 - __(E)__ [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49): 15 min
 - __(E)__ [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55): 30 min
-- __(E)__ [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8): ~~210 min~~ (suma de las issues [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38) y [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39))
+- __(E)__ [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8): ~~240 min~~ (suma de las issues [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38), [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39) y [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55) )
 - __(V)__ [Estadísticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19): 20 min
 
 #### Alicia Viñas Ordóñez
@@ -85,6 +87,7 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(E)__ [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34): 30 min
 - __(V)__ [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42): 30 min
 - __(V)__ [Adaptar cálculo estadísticas a los cambios de Auth](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53): 30 min
+
 
 A continuación se define un registro de las principales reuniones e hitos que han ocurrido durante el desarrollo del proyecto. Además, se adjuntan en ella miembros involucrados y la imputación de tiempos:
 
@@ -110,6 +113,16 @@ A continuación se define un registro de las principales reuniones e hitos que h
 | 11/01/2019 | José Manuel Bellido Cuesta, José Antonio Carmona Fombella, Pablo Martínez Figueroa, Antonio Manuel Montaño Aguilera, Alicia Viñas Ordóñez | Reunión del equipo de trabajo                               | Reunión del grupo de Decide Ganímedes Visualización para hacer el reparto de tareas para finalizar la documentación del mismo.                                                                                                              | 60'      |
 | 11/01/2019 | José Manuel Bellido Cuesta, José Antonio Carmona Fombella, Pablo Martínez Figueroa, Alicia Viñas Ordóñez                                  | Reunión del equipo de trabajo                               | Configuración final de las releases en Travis y el despliegue en Heroku para su realización de forma automática.                                                                                                                                                      | 132'     |
 | 11/01/2019 | José Antonio Carmona Fombella                                                                                                             | Despliegue del proyecto                                     | Se procedió a desplegar el proyecto en Heroku                                                                                                                                                                                      | 5'       |
+
+Tabla 
+
+| Miembro  |  Tiempo Incidencias  |  Tiempo Reuniones e hitos  | Total  |
+|---|:---:|:---:|:---:|
+|  Jose Manuel Bellido Cuesta  |  1270 min |  920 min | 2190 min = 36h 30min|
+|  Jose Antonio Carmona Fombella  | 1265 min |  1595 min  | 2860 min = 47h 40min |
+|  Pablo Martínez Figueroa  |  415 min |  890 min  | 1305 min = 21h 45min  |
+|  Antonio Manuel Montaño Aguilera  | 425 min  |  235min | 660 min = 11h  |
+|  Alicia Viñas Ordóñez  | 1855 min  |  1055 min | 2910 min = 48h 30min  |
 
 Con las evidencias anteriormente expuestas acordamos la puntuación de la implicación de los diferentes miembros en las siguientes:
 
