@@ -53,7 +53,10 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(E)__ - [Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27): 45 min
 - __(E)__ - [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52): 90 min
 - __(E)__ - [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54): 15 min
+- __(V)__ - [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26): 15 min
+- __(V)__ - [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24): 15 min
 - __(V)__ - [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50): 15 min
+- __(V)__ - [EXT - Tipo de PostProc](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/41): 10 min
 
 #### Antonio Manuel Montaño Aguilera
 - __(E)__ [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13): 150 min
