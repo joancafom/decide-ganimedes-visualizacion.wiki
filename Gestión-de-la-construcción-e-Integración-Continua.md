@@ -1,6 +1,6 @@
 El repositorio dispone de un Sistema de Integración continua (Travis CI) configurado de tal manera que, cuando un miembro termine de realizar un cambio referente a una iteración funcional, se proceda a la ejecución de los tests para verificar su corrección. Esta comprobación se realiza en todas las ramas, pues de su corrección depende la correcta integración entre ellas y con los repositorios. 
 
-Si tras la sincronización de los nuevos cambios con el repositorio remoto  el sistema de CI detectara un fallo, el autor de los mismos deberá proceder a su subsanación. Este proceso se repetirá hasta que los tests no reporten problemas. Un ejemplo de ello puede ser encontrado en la _Figura 1_
+Si tras la sincronización de los nuevos cambios con el repositorio remoto  el sistema de CI detectara un fallo, el autor de los mismos deberá proceder a su subsanación. Este proceso se repetirá hasta que los tests no reporten problemas. Un ejemplo de ello puede ser encontrado en la _Figura 1_.
 
 ![](https://github.com/joancafom/PracticasEGC/blob/master/images/GCIC/ci_fallo.png?raw=true)
 _Figura 1: Subsanación de un error detectado por el CI agent_
