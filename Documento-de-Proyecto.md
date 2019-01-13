@@ -75,53 +75,6 @@ En cuanto a la documentación, todos los miembros serán igualmente responsables
 
 A continuación se detalla la lista de las incidencias de las que cada miembro ha tomado el rol de __Encargado__:
 
-#### Jose Manuel Bellido Cuesta
-
-- [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7)
-- [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10)
-- [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12)
-- [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14)
-- [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26)
-- [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33)
-- [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50)
-- [Aplicar colores predeterminados las páginas con votaciones no finalizadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/51)
-
-#### Jose Antonio Carmona Fombella
-
-- [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5)
-- [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
-- [Estadísiticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19)
-- [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21)
-- [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22)
-- [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23)
-- [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42)
-- [Adaptar las estadísticas a los cambios de los demás módulos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/45)
-- [Adaptar cálculo estadísticas a los cambios de Auth
-](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53)
-
-#### Pablo Martínez Figueroa
-- [Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17)
-- [Gráfica para PostProc:Seats](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/25)
-- [Gráfica para PostProc:Parity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/27)
-- [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52)
-- [Desarrollar fichero CSS para list_ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/54)
-
-#### Antonio Manuel Montaño Aguilera
-- [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13)
-- [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38)
-- [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39)
-- [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49)
-- [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8)
-
-#### Alicia Viñas Ordóñez
-- [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2)
-- [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16)
-- [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18)
-- [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20)
-- [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24)
-- [Exportar en formato .png](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/32)
-- [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34)
-
 La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
 
 ### Entorno de Desarrollo
