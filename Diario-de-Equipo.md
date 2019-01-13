@@ -43,13 +43,23 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 - [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8)
 
 #### Alicia Viñas Ordóñez
+- __(V)__ [Implementar CI con Travis](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/1): 10 min
 - __(E)__ [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2): 420 min
+- __(V)__ [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5): 30 min
+- __(V)__ [[EXT] - Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 30 min
+- __(V)__ [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14): 15 min
 - __(E)__ [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16): 90 min
 - __(E)__ [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18): 510 min
 - __(E)__ [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20): 150 min
+- __(V)__ [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21): 30 min
+- __(V)__ [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23): 90 min
 - __(E)__ [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24): 180 min
+- __(V)__ [Gráfica para PostProc:Seats](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/25): 30 min
 - __(E)__ [Exportar en formato .png](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/32): 90 min
+- __(V)__ [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33): 90 min
 - __(E)__ [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34): 30 min
+- __(V)__ [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42): 30 min
+- __(V)__ [Adaptar cálculo estadísticas a los cambios de Auth](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53): 30 min
 
 A continuación se define un registro de las principales reuniones e hitos que han ocurrido durante el desarrollo del proyecto. Además, se adjuntan en ella miembros involucrados y la imputación de tiempos:
 
