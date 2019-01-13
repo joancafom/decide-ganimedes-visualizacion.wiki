@@ -12,11 +12,15 @@ Para empezar, debemos abrir una incidencia que refleje la necesidad de un cambio
 
 _Figura 1: Descripción de la incidencia_
 
+<br>
+
 Una vez añadida la __descripción__ y la __rama__ a la que pertenece dicha incidencia, se deberá asignar al responsable de la iteración funcional a la que haga referencia, como se muestra en la _Figura 2_. En este caso, la _issue_ alude a las traducciones, cuyo responsable es Antonio Montaño (__@Reloxed__):
 
 ![Assignee](https://i.ibb.co/10P2c8v/Assignee.jpg)
 
 _Figura 2: Asignación de responsable_
+
+<br>
 
 Tras esto, se le añadirán las etiquetas de prioridad y tipo correspondientes, como se observa en la _Figura 3_, según establece la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#etiquetas-prioridades-y-tipos). En este caso, se le etiquetará como una _mejora_ con _prioridad:media_:
 
@@ -24,17 +28,23 @@ Tras esto, se le añadirán las etiquetas de prioridad y tipo correspondientes, 
 
 _Figura 3: Etiquetado de una incidencia_
 
+<br>
+
 Para poder hacer un seguimiento del _Estado_ de la incidencia, también se añadirá al proyecto _Estado_, como se refleja en la _Figura 4_. De esta forma, la incidencia quedará añadida al panel Kanban con el resto de tareas del proyecto:
 
 ![Estado](https://i.ibb.co/Rvrg42x/Estado.jpg)
 
 _Figura 4: Adición de la incidencia al proyecto_
 
+<br>
+
 Por último, se añade al _Milestone_ correspondiente, mostrado en la _Figura 5_:
 
 ![Milestone](https://i.ibb.co/5cV0mKX/Milestone.jpg)
 
 _Figura 5: Inclusión de la incidencia en el milestone_
+
+<br>
 
 **Paso 2: Aceptación y comienzo de la incidencia**
 
@@ -46,7 +56,10 @@ _Figura 6: Aceptación de la incidencia_
 
 ![Estado](https://i.ibb.co/37WhzxR/Proyecto.jpg)
 
+
 _Figura 7: Evolución del estado de una incidencia_
+
+<br>
 
 Cuando el __Encargado__ de la incidencia esté listo para comenzar a trabajar en ella, este deberá pasar el _Estado_ de la misma a _Comenzado_. Es entonces el momento de empezar su resolución.
 
@@ -65,6 +78,8 @@ Ahora, el encargado está preparado para comenzar a cambiar el código necesario
 ![Cambios en el código](https://i.ibb.co/C62KgVb/Trans.jpg)
 
 _Figura 8: Visual Studio Code_
+
+<br>
 
 En este caso, se identifican todas las cadenas de caracteres a traducir, se las rodea y y se les añade la sentencia _trans_, tal y como se observa en la _Figura 8_. Por ejemplo, la cadena _"Team"_ quedará de la siguiente forma:
 ```
@@ -87,6 +102,8 @@ msgstr: "Equipo"
 
 _Figura 9: Traducciones añadidas al archivo "django.po"_
 
+<br>
+
 Una vez añadidas, se ejecutará el siguiente comando:
 
 ```
@@ -98,6 +115,8 @@ Esto añadirá los mensajes a un archivo compilado llamado _django.mo_ que será
 ![Traducciones correctas](https://i.ibb.co/QbmzdTK/Traduccion-Realizada.jpg)
 
 _Figura 10: Traducciones mostradas correctamente_
+
+<br>
 
 El __Encargado__ ahora subirá a su rama los cambios mediante la realización de un commit. Para ello, se seguirá la plantilla definida en [Guía de los commits](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente#gu%C3%ADa-de-los-commits) así como las directrices allí marcadas. Se ejecutarán entonces los siguientes comandos:
 
@@ -113,6 +132,8 @@ Además, en el _commit_ deberá referenciar la incidencia a la que está vincula
 
 _Figura 11: Realización del commit_
 
+<br>
+
 **Paso 4: Cierre y verificación de la incidencia**
 
 Una vez resuelta la incidencia, el __Encargado__ la pasa a _Arreglado_ en el tablero de proyecto. Tras esto llega el turno de la verificación. Como el responsable de la _issue_ coincide con el miembro __Encargado__, deberá designarse una segunda persona que tome el papel de __Verificador__, reflejado en la _Figura 12_. Para este ejemplo, esta persona será Jose Antonio Carmona (__@joancafom__).
@@ -120,6 +141,8 @@ Una vez resuelta la incidencia, el __Encargado__ la pasa a _Arreglado_ en el tab
 ![Verificador](https://i.ibb.co/RNTFPJf/Verificador.jpg)
 
 _Figura 12: Designación del verificador_
+
+<br>
 
 Para realizar la verificación, el miembro en cuestión se descarga los últimos cambios que existen en la rama a la que la funcionalidad hace referencia. Una vez que comprueba que el objetivo se ha cumplido, pasará el _Estado_ a _Verificado_.
 
