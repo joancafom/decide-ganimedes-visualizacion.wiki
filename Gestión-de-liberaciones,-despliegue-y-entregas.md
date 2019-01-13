@@ -1,10 +1,3 @@
->Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
-
->-   Proceso definido para las liberaciones
->-   Proceso definido para el despliegue
->-   Proceso definido para las entregas
->-   Política de nombrado e identificación de los entregables.
-
 ### Proceso para las liberaciones y entregas
 
 La realización de _releases_ vendrá marcada por el calendario propio de entregas de la asignatura. El equipo se encargará de desarrollar sus cambios hasta que la fecha del _milestone_ sea cercana y, entonces, el coordinador requerirá a los integrantes la puesta en común de cambios en la rama _develop_. Acto seguido, el coordinador podrá decidir si fusionar los cambios con aquellos presentes en el repositorio compartido con el resto de subsistemas. Este paso garantiza la puesta al día de las demás partes de Decide-Ganimedes, pero indirectamente podría introducir conflictos indeseados dada la cercanía del _milestone_. Es por ello por lo que el coordinador valorará los mismos y procederá de la mejor forma que considere.
