@@ -1,5 +1,3 @@
->Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
-
 Tras haber llegado a la finalización de este proyecto, podemos catalogar el mismo como una experiencia enriquecedora. Nos ha permitido ahondar ya no sólo en diferentes framworks y tecnologías, sino en las habilidades y procesos que dan  soporte a la ingeniería del software. 
 
 En primer lugar, destacamos el aprendizaje del uso de las distintas herramientas que hemos utilizado durante el desarrollo del proyecto. Hemos aprendido una forma de organización eficiente en **GitHub**, a desarrollar un proyecto con el framework de **Django** y a desplegar un proyecto en un servidor de aplicaciones como **Heroku**. También hemos podido explorar las habilidades que **Docker** nos brinda. En definitiva, un conjunto de herramientas que actualmente cuenta con relevancia en nuestro sector.
