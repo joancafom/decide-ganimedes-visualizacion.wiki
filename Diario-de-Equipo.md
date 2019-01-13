@@ -43,13 +43,13 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 - [Traducir la interfaz a otros idiomas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/8)
 
 #### Alicia Viñas Ordóñez
-- [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2)
-- [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16)
-- [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18)
-- [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20)
-- [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24)
-- [Exportar en formato .png](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/32)
-- [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34)
+- __(E)__ [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2): 420 min
+- __(E)__ [Aplicar estilo CSS a las plantillas de los resultados que se exportan](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/16): 90 min
+- __(E)__ [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18): 510 min
+- __(E)__ [Estadísticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20): 150 min
+- __(E)__ [Gráfica para PostProc:Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/24): 180 min
+- __(E)__ [Exportar en formato .png](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/32): 90 min
+- __(E)__ [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34): 30 min
 
 A continuación se define un registro de las principales reuniones e hitos que han ocurrido durante el desarrollo del proyecto. Además, se adjuntan en ella miembros involucrados y la imputación de tiempos:
 
