@@ -71,9 +71,7 @@ Debemos destacar aquí que esta asignación no se realiza de forma autoritaria, 
 
 En cuanto a la documentación, todos los miembros serán igualmente responsables de su corrección y tendrán el deber de realizar los apartados de la misma. Durante el proyecto, generalmente hemos redactado los procesos y la documentación asociada durante la ejecución de las reuniones de grupo, por lo que teóricamente la implicación de todos los miembros respecto a ellos debería ser la misma.
 
-A continuación se detalla la lista de las incidencias de las que cada miembro ha tomado el rol de __Encargado__:
-
-La imputación de horas de cada una de ellas puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo)
+Puede consultarse en el [Diario de Equipo.](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Diario-de-Equipo) la lista de incidencias y el cómputo de horas desglosadas por miembro.
 
 ### Entorno de Desarrollo
 
