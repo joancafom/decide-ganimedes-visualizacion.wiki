@@ -114,7 +114,8 @@ A continuación se define un registro de las principales reuniones e hitos que h
 | 11/01/2019 | José Manuel Bellido Cuesta, José Antonio Carmona Fombella, Pablo Martínez Figueroa, Alicia Viñas Ordóñez                                  | Reunión del equipo de trabajo                               | Configuración final de las releases en Travis y el despliegue en Heroku para su realización de forma automática.                                                                                                                                                      | 132'     |
 | 11/01/2019 | José Antonio Carmona Fombella                                                                                                             | Despliegue del proyecto                                     | Se procedió a desplegar el proyecto en Heroku                                                                                                                                                                                      | 5'       |
 
-Tabla 
+
+Seguidamente, se muestra una tabla resumen con la imputación de horas por cada miembro del equipo:
 
 | Miembro  |  Tiempo Incidencias  |  Tiempo Reuniones e hitos  | Total  |
 |---|:---:|:---:|:---:|
