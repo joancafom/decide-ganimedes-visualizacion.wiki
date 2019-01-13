@@ -22,17 +22,27 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 
 
 #### Jose Antonio Carmona Fombella
-
-- [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5)
-- [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
-- [Estadísiticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19)
-- [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21)
-- [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22)
-- [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23)
-- [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42)
-- [Adaptar las estadísticas a los cambios de los demás módulos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/45)
-- [Adaptar cálculo estadísticas a los cambios de Auth
-](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53)
+- __(E)__ - [Implementar CI con Travis](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/1): 15 min 
+- __(V)__ - [Exportar en formato .pdf](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/2): 40 min
+- __(E)__ - [Estadísiticas básicas de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/5): 65 min
+- __(V)__ - [EXT - Diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7): 10 min
+-  __(E)__ - [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11): 20 min
+-  __(V)__ - [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12): 25 min
+- __(E)__ -  [Estadísiticas avanzadas de votación I](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/19): 180 min
+- __(V)__ -  [Estadísiticas avanzadas de votación II](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/20): 45 min
+-  __(E)__ - [Implementación de una caché para las estadísticas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/21): 340 min
+-  __(E)__ - [Estilado de las estadísticas en tiempo de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/22): 120 min
+-  __(E)__ - [Exportar en formato .json](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/23): 120 min
+-  __(V)__ - [Porcentaje de participación por sexos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/34): 15 min
+-  __(V)__ - [Traducir los archivos ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/38): 10 min
+-  __(V)__ - [Traducir los archivos ongoing.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/39): 10 min
+-  __(E)__ - [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42): 40 min
+-  __(E)__ - [Adaptar las estadísticas a los cambios de los demás módulos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/45): 135 min
+-  __(V)__ - [Página para una votación terminada sin su recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/49): 15 min
+-  __(V)__ - [Listado de votaciones terminadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/52): 15 min
+-  __(E)__ - [Adaptar cálculo estadísticas a los cambios de Auth
+](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53): 35 min
+-  __(V)__ - [Traducir list_ended.html, not_started.html y not_tally.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/55): 10 min
 
 #### Pablo Martínez Figueroa
 - [Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17)
