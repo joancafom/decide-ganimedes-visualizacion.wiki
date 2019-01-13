@@ -6,14 +6,15 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 
 #### Jose Manuel Bellido Cuesta
 
-- [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7)
-- [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10)
-- [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12)
-- [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14)
-- [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26)
-- [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33)
-- [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50)
-- [Aplicar colores predeterminados las páginas con votaciones no finalizadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/51)
+- __(E)__ [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7): 90 min
+- __(E)__ [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 480 min
+- __(E)__ [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12): 30 min
+- __(E)__ [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14): 15 min
+- __(E)__ [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26): 300 min
+- __(E)__ [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33): 240 min
+- __(E)__ [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50): 15 min
+- __(E)__ [Aplicar colores predeterminados las páginas con votaciones no finalizadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/51): 15 min
+- 
 
 #### Jose Antonio Carmona Fombella
 
