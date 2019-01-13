@@ -1,8 +1,3 @@
->Se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
-
->-   Guía de cómo y cuándo hacer  _commits_: de enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
->-   _Usage model_  del repositorio: ¿cómo se gestiona el repositorio?
-
 Con carácter general,  el repositorio contendrá las pruebas, documentos, ficheros de configuración y cualquier otro archivo de interés para el proyecto. Con el objetivo de evitar la redundancia y optimizar el espacio, los binarios, ficheros de carácter temporal o generables a partir de otros elementos ya existentes, quedarán excluidos del mismo.
 
 ### Usage Model
