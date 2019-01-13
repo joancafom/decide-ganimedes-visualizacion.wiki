@@ -136,15 +136,36 @@ La imputación de horas de cada una de ellas puede consultarse en el [Diario de 
 
 ### Entorno de Desarrollo
 
-En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual que usa Ubuntu 18.04.1 LTS. Todo el equipo ha trabajado sobre una copia de dicha máquina. En ella se han instalado las herramientas necesarias para desarrollar nuestro proyecto:
+En _Decide-Ganímedes-Visualización_ hemos creado una máquina virtual basada en Ubuntu 18.04.1 LTS. Todo el equipo ha trabajado sobre una copia de dicha máquina. En ella se han instalado las herramientas necesarias para desarrollar nuestro proyecto:
 
-* Visual Studio Code v1.28.2 o posterior
+* Intérprete de _Python 3_, incluido de serie en nuestra distribución.
+
+* _Visual Studio Code v1.28.2_ o posterior
     * Descargar desde [este](https://code.visualstudio.com/) enlace e instalarlo.
-    * [Opcional] Una vez instalado VSCode, descargar e instalar desde la propia _IDE_ la extensión _Python_ y _Django_.
+    * [Opcional] Una vez instalado _VSCode_, descargar e instalar desde la propia _IDE_ las extensiones _Python_ y _Django_.
+
+* _Venv_ de _Python_, que proporciona la posibilidad de crear entornos virtuales
+	* ``` $ apt-get install python3-venv ```
 
 * Mediante Git clonamos el repositorio en la carpeta /Documentos y ejecutamos los siguientes comandos:
-    1. Vamos al directorio donde se encuentre el repositorio y ejecutamos el comando _pip3 install -r requirements.txt_ para instalar los componentes necesarios para el desarrollo.
-    2. De nuevo ejecutamos otro comando, esta vez _pip3 install -U pylint_, un intérpretador de código bastante completo. 
-    3. A continuación, nos situamos en la carpeta _decide_ y ejecutamos los comandos _python3 manage.py makemigrations_ y _python3 manage.py migrate_.
-    4. Ahora procedemos a crear un usuario con permisos de administrador. Para ello, ejecutamos en la misma localización que el paso anterior el siguiente comando: _python3 manage.py createsuperuser_. Se nos solicitarán cierto datos que deberemos proporcianar para crear este usuario.
-    5. Por último, ejecutamos el comando _python3 manage.py runserver_ para inicializar el servidor en local y poder visualizar cambios.
+
+    1. Vamos al directorio donde se encuentre el repositorio (_/Documentos/decide-ganimedes-visualizacion_) y ejecutamos los siguientes comandos para crear un entorno virtual e instalar los componentes necesarios para el desarrollo.
+	    * ```$ python3 -m venv env```   
+	    * ```$ env/bin/pip3 install -r requirements.txt```
+	    
+    2. De nuevo ejecutamos otro comando, esta vez ```$ env/bin/pip3 install -U pylint```, un analizador de código bastante completo para _VSCode_. 
+    
+    3. Debido a la configuración del fichero _.gitignore_ y para evitar conflictos entre los distintos módulos se ha excluido del repositorio el fichero necesario _local_settings.py_. Lo descargamos y descomprimimos del siguiente [enlace](https://www.dropbox.com/s/mhidqdoomj82c2a/GanimedesVisualizacionConfiguracion.zip?dl=0). A continuación, lo copiamos a la ruta _decide-ganimedes-visualizacion/decide_.
+   
+    4. Abrimos _VSCode_ continuación, y seleccionamos la carpeta de nuestro proyecto _"decide-ganimedes-visualizacion"_. Ejecutamos ahora los siguientes comandos desde la consola integrada del editor para inicializar el proyecto:
+   	    * ```$ source env/bin/activate```   (establece el entorno virtual de Python)
+   	    *  ```$ cd decide```
+	    * ```$ python3 manage.py makemigrations```
+	    * ``` $ python3 manage.py migrate ```
+	    * ``` $ python3 manage.py compilemessages ```
+	    
+    5. Ahora procedemos a crear un usuario con permisos de administrador. Para ello, ejecutamos en la misma localización que el paso anterior el siguiente comando: ```$ python3 manage.py createsuperuser```. Se nos solicitarán ciertos datos que deberemos proporcionar para crear este usuario.
+    
+    6. Por último, ejecutamos el comando ```$python3 manage.py runserver ``` para inicializar el servidor en local y poder visualizar cambios.
+
+Nota: Este proceso de configuración y puesta a punto en la práctica ha sido simplificado mediante el uso de unos _Scripts_ de producción propia y __especialemente diseñados para nuestra máquina.__ Se pueden consultar estos _Scripts_ que se encuentran en el mismo _.zip_ que el archivo _local_settings.py_ en el siguiente [enlace](https://www.dropbox.com/s/mhidqdoomj82c2a/GanimedesVisualizacionConfiguracion.zip?dl=0).
