@@ -6,9 +6,10 @@ Para asegurar que el código que se incluye es correcto y completo en cuanto a f
 
 Las liberaciones están automatizadas usando aprovechando para ello el sistema de integración continua. Recordemos que cuando el CI detecta un cambio sobre cualquier rama este lanza los tests para verificar la corrección de los mismos. 
 
-En concreto, para la automatización usando _Travis CI_, se hace uso de las _Variables de Entorno_ que este nos brinda. Estas son sólo unos parámetros con ciertos valores que intervendrán en la ejecución del fichero de configuración _.travis.yml_, pudiendo modificar su flujo. Cabe destacar que todos los grupos de Decide-Ganimedes utilizamos las mismas variables ya que establecimos un proceso de gestión de liberaciones común.
+En concreto, para la automatización usando _Travis CI_, se hace uso de las _Variables de Entorno_ que este nos brinda, como podemos ver en la _Figura 1_. Estas son sólo unos parámetros con ciertos valores que intervendrán en la ejecución del fichero de configuración _.travis.yml_, pudiendo modificar su flujo. Cabe destacar que todos los grupos de Decide-Ganimedes utilizamos las mismas variables ya que establecimos un proceso de gestión de liberaciones común.
 
 ![enter image description here](https://github.com/joancafom/PracticasEGC/blob/master/images/EGLDE/var_travis.png?raw=true)
+_Figura 1: Variables de Entorno en Travis CI_
 
 La lista de variables y sus funcionalidades son las siguientes:
 
@@ -44,8 +45,9 @@ Cada módulo perteneciente al equipo de Decide-Ganímedes comenzó con una estra
 - YYYY hace referencia al año actual.
 
 ![enter image description here](https://github.com/joancafom/PracticasEGC/blob/4f98a702816d39a28664118b8fbc90ab2c4b7bac/images/EGLDE/releases.png?raw=true)
+_Figura 2: Releases en GitHub_
 
-Las _releases_ se pondrán bajo el sistema de control de versiones que ofrece _GitHub_, y que permite tener un directorio con el histórico de las mismas y su código asociado. Por su parte, la versión desplegada en la web y que actualmente se encuentra en ejecución corresponde con la más reciente de las _releases_ que aparecen en el listado. Se puede acceder a él mediante el siguiente [enlace](https://github.com/joancafom/decide-ganimedes-visualizacion/releases).
+Las _releases_ se pondrán bajo el sistema de control de versiones que ofrece _GitHub_, y que permite tener un directorio con el histórico de las mismas y su código asociado. Por su parte, la versión desplegada en la web y que actualmente se encuentra en ejecución corresponde con la más reciente de las _releases_ que aparecen en el listado de la _Figura 2_. Se puede acceder a él mediante el siguiente [enlace](https://github.com/joancafom/decide-ganimedes-visualizacion/releases).
 
 ### Licencia
 Debido a las condiciones de licencia del proyecto heredado, se ha decidido continuar con la misma licencia. En concreto, hablamos de la _GNU Affero General Public License v3.0_, que garantiza que cualquier modificación aplicada al código deba ser publicada y relicenciada usando la misma. 
