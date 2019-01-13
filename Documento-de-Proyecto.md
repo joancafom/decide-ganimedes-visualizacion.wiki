@@ -55,7 +55,7 @@ El listado de cambios desarrollados por el equipo son los siguientes:
 
 La planificación del proyecto se desarrolla dentro del marco de la asignatura, que establece la existencia de 3 _milestones_ principales. Nuestro acercamiento se basa en la identificación de diferentes grupos de cambios (conocidos como iteraciones funcionales) desde la fase más temprana del proyecto. Esto fija una línea base de modificaciones común a todos los _milestones_ desde el inicio. Así, nuestro objetivo se define como la correcta implementación de esos cambios para la entrega final.
 
-La planificación en nuestro equipo toma como base la asignación de diferentes iteraciones funcionales a los miembros. Concretamente, cada miembro será __Responsable__ de una única iteración funcional. Este hecho no limita su implementación al mismo, sino que más bien establece a la persona que debe velar por la correcta implementación y funcionamiento de cada una. A continuación se presentan las diferentes iteraciones funcionales que se han realizado, así como el miembro responsable:
+La planificación en nuestro equipo toma como base la asignación de diferentes iteraciones funcionales a los miembros. Concretamente, cada miembro será __Responsable__ de una única iteración funcional. Este hecho no limita su implementación al mismo, sino que más bien establece a la persona que debe velar por la correcta funcionamiento. A continuación se presentan las diferentes iteraciones funcionales que se han realizado, así como el miembro responsable:
 
 - __Creación de gráficas y estudio de datos para los resultados:__ Pablo Martínez Figueroa
 - __Estudios estadísticos en tiempo real sobre el censo de una votación__: Jose Antonio Carmona Fombella
