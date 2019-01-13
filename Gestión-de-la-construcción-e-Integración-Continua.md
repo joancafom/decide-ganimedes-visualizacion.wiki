@@ -36,4 +36,7 @@ Se va a seguir un modelo de integración denominado _sandwich_, en el que se con
 
 #### Automatización de pruebas
 
-Para la automatización de los tests se va a seguir usando el framework por defecto de Django que el proyecto traía consigo. Mediante esta utilidad es posible generar de forma sencilla y rápida diversos _test cases_ así como su comprobación.
+Para la automatización de los tests se va a seguir usando el framework por defecto de Django que el proyecto traía consigo. Mediante esta utilidad es posible generar de forma sencilla y rápida diversos _test cases_ así como su comprobación. En la _Figura 3_ podemos observar la salida del agente CI tras la realización correcta de los tests de comprobación.
+
+![](https://github.com/joancafom/PracticasEGC/blob/093038b987e7293013eba4681d058c3277e06b75/images/GCIC/test_django.png?raw=true)
+_Figura 3: Ejecución automática de las pruebas_
