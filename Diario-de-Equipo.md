@@ -6,15 +6,20 @@ El método de Planificación y reparto de tareas queda definido y justificado en
 
 #### Jose Manuel Bellido Cuesta
 
-- __(E)__ [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7): 90 min
-- __(E)__ [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 480 min
-- __(E)__ [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12): 30 min
-- __(E)__ [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14): 15 min
-- __(E)__ [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26): 300 min
-- __(E)__ [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33): 240 min
-- __(E)__ [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50): 15 min
 - __(E)__ [Aplicar colores predeterminados las páginas con votaciones no finalizadas](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/51): 15 min
-- 
+- __(E)__ [Aplicar estilado a las páginas de votaciones terminadas sin recuento realizado](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/50): 15 min
+- __(V)__ [Adaptar las estadísticas a los cambios de los demás módulos](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/45): 15 min
+- __(E)__ [Exportar en formato .xml](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/33): 240 min
+- __(E)__ [Gráfica para PostProc:Team](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/26): 300 min
+- __(V)__ [Exportar en formato .csv](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/18): 15 min
+- __(V)__ [Gráfica para PostProc:Identity](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/17): 20 min
+- __(E)__ [Desarrollar fichero CSS para not_started.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/14): 15 min
+- __(V)__ [Desarrollar fichero CSS para ended.html](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/13): 20 min
+- __(E)__ [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12): 30 min
+- __(V)__ [Establecer plantillas para cada caso de votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/11)
+- __(E)__ [Interfaz de Varias preguntas en la misma votación](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/10): 480 min
+- __(E)__ [Definir parámetros para desarrollar un diseño único](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/7): 90 min
+
 
 #### Jose Antonio Carmona Fombella
 
