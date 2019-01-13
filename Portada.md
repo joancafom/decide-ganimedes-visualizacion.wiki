@@ -5,11 +5,11 @@ Grupo: G1 (Mañana)
 
 ### Miembros y grado de implicación
 
-* [Bellido Cuesta, Jose Manuel](https://github.com/josembell)
-* __[Carmona Fombella, Jose Antonio](https://github.com/joancafom)__
-* [Martínez Figueroa, Pablo](https://github.com/pablomf97)
-* [Montaño Aguilera, Antonio Manuel](https://github.com/Reloxed)
-* [Viñas Ordóñez, Alicia](https://github.com/aliviaord)
+* [Bellido Cuesta, Jose Manuel](https://github.com/josembell): 5
+* __[Carmona Fombella, Jose Antonio](https://github.com/joancafom)__ : 5
+* [Martínez Figueroa, Pablo](https://github.com/pablomf97): 4
+* [Montaño Aguilera, Antonio Manuel](https://github.com/Reloxed): 2.03
+* [Viñas Ordóñez, Alicia](https://github.com/aliviaord): 5
 
 ### Enlaces de interés:
 
