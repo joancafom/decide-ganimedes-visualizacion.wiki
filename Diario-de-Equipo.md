@@ -4,6 +4,7 @@ La fecha de comienzo del proyecto se sitúa el día __20 de Octubre de 2018__, c
 
 El método de Planificación y reparto de tareas queda definido y justificado en el apartado [Planificación del Proyecto](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Documento-de-Proyecto#planificaci%C3%B3n-del-proyecto). 
 
+## Desglose de incidencias y Tiempos
 A continuación se detalla la lista de las incidencias de las que cada miembro ha tomado el rol de __Encargado__ (identificado como __E__), rol de __Verificador__ (identificado como __V__), así como la imputación de tiempos para cada una de ellas:
 
 #### Jose Manuel Bellido Cuesta
@@ -88,6 +89,7 @@ A continuación se detalla la lista de las incidencias de las que cada miembro h
 - __(V)__ [Acceso fallido a estadísticas en caché](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/42): 30 min
 - __(V)__ [Adaptar cálculo estadísticas a los cambios de Auth](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/53): 30 min
 
+## Reuniones e hitos 
 
 A continuación se define un registro de las principales reuniones e hitos que han ocurrido durante el desarrollo del proyecto. Además, se adjuntan en ella miembros involucrados y la imputación de tiempos:
 
@@ -114,6 +116,9 @@ A continuación se define un registro de las principales reuniones e hitos que h
 | 11/01/2019 | José Manuel Bellido Cuesta, José Antonio Carmona Fombella, Pablo Martínez Figueroa, Alicia Viñas Ordóñez                                  | Reunión del equipo de trabajo                               | Configuración final de las releases en Travis y el despliegue en Heroku para su realización de forma automática.                                                                                                                                                      | 132'     |
 | 11/01/2019 | José Antonio Carmona Fombella                                                                                                             | Despliegue del proyecto                                     | Se procedió a desplegar el proyecto en Heroku                                                                                                                                                                                      | 5'       |
 
+
+
+## Resumen y conclusión
 
 Seguidamente, se muestra una tabla resumen con la imputación de horas por cada miembro del equipo:
 
