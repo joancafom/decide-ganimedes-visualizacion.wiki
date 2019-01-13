@@ -18,7 +18,7 @@ Tras esto, se le añadirán las etiquetas de prioridad y tipo correspondientes, 
 
 ![Labels](https://i.ibb.co/gj1M0Kb/Labels.jpg)
 
-Para poder hacer un seguimiento del _Estado_ de la incidencia, también se añadirá al proyecto _Estado_:
+Para poder hacer un seguimiento del _Estado_ de la incidencia, también se añadirá al proyecto _Estado_. De esta forma, la incidencia quedará añadida al panel Kanban con el resto de tareas del proyecto:
 
 ![Estado](https://i.ibb.co/Rvrg42x/Estado.jpg)
 
@@ -28,35 +28,36 @@ Por último, se añade al _Milestone_ correspondiente:
 
 **Paso 2: Aceptación y comienzo de la incidencia**
 
-Al añadir esta incidencia, automáticamente su _Estado_ pasa a ser _Nuevo_. El responsable de la incidencia deberá, si procede, aceptar la incidencia pasando su _Estado_ a _Aceptado_. El protocolo de la evolución del estado viene definido en la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#estado). Tras esto, el responsable designará un encargado para que resuelva la incidencia. En este caso, el encargado será Antonio Montaño (_Reloxed_ en GitHub):
+Al añadir esta incidencia, automáticamente su _Estado_ pasa a ser _Nuevo_. El __Responsable__ de la incidencia deberá, si procede, aceptarla pasando su _Estado_ a _Aceptado_. Este protocolo de la evolución del estado viene definido de forma más extensa en la [Gestión de incidencias](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-Cambio#estado). Tras esto, el __Responsable__ designará un __Encargado__ para que resuelva la incidencia y dejará constancia de ello mediante la publicación de un comentario. En este caso, el encargado será Antonio Montaño (__@Reloxed__):
 
 ![Aceptado y encargado](https://i.ibb.co/XVpc6j6/Aceptado-y-encargado.jpg)
 ![Estado](https://i.ibb.co/37WhzxR/Proyecto.jpg)
 
-Cuando el encargado de la incidencia comience a resolverla, éste deberá pasar el estado de dicha incidencia a _Comenzado_. En este momento se procede a resolver la incidencia.
+Cuando el __Encargado__ de la incidencia esté listo para comenzar a trabajar en ella, este deberá pasar el _Estado_ de la misma a _Comenzado_. Es entonces el momento de empezar su resolución.
 
 **Paso 3: Resolución de la incidencia**
 
-Para proceder a resolver la incidencia, el encargado deberá operar en la rama asignada a la funcionalidad correspondiente, en este caso _traduccion_. Lo primero será traer los cambios que haya en la rama _develop_ para trabajar con el código lo más actualizado posible. Se hará con el siguiente comando:
+Para proceder a resolver la incidencia, el __Encargado__ deberá operar en la rama asignada a la funcionalidad correspondiente, siendo en este caso la de _traduccion_. 
+
+Primero, traeremos los cambios que haya en la rama de desarrollo principal (_develop_) para garantizar que disponemos de una copia del código más actualizado posible. Se hará con el siguiente comando:
 
 ```
 $ git pull origin develop
 ```
 
-Cuando tenemos el proyecto actualizado, el encargado comenzará a cambiar el código necesario para resolver la incidencia. Para ello usará el entorno de desarrollo en nuestra máquina virtual Visual Studio Code. Se harán los cambios necesarios para traducir al completo el archivo _ended.html_:
+Ahora, el encargado está preparado para comenzar a cambiar el código necesario para resolver la incidencia. Para ello usará _Visual Studio Code_, el entorno de desarrollo configurado por defecto en nuestra máquina virtual. En este caso específico, se harán los cambios necesarios para traducir al completo el archivo _ended.html_:
 
 ![Cambios en el código](https://i.ibb.co/C62KgVb/Trans.jpg)
 
-En este caso, se identifican todas las cadenas de caracteres y se le añade la propiedad _trans_. Por ejemplo, para traducir la cadena _Team_, se hará de la siguiente forma:
-
+En este caso, se identifican todas las cadenas de caracteres a traducir, se las rodea y y se les añade la sentencia _trans_. Por ejemplo, la cadena _"Team"_ quedará de la siguiente forma:
 ```
 {% trans "Team" %}
 ```
 
-Tras esto, se añadirán a los archivos de localización tanto de español como de catalán de la siguiente forma. Este archivo se llama _django.po_:
+Django usa unos archivos de localización que establecen una relación entre la id de un mensaje y su traducción. Este archivo se conoce como _django.po_. Tras realizar el paso anterior, se añadirán al mismos las correspondientes traducciones en español y catalán de la siguiente forma:
 
 1. Se indica el archivo y la línea donde se encuentra dicha palabra o frase.
-2. Se indica la _id_ del mensaje, es decir, lo que se encuentra entre las comillas en _trans_.
+2. Se indica la _id_ del mensaje, que se corresponde con el texto entrecomillado en la sentencia _trans_.
 3. Se añade la traducción del mensaje.
 
 ```
@@ -70,18 +71,18 @@ msgstr: "Equipo"
 Una vez añadidas, se ejecutará el siguiente comando:
 
 ```
-django-admin compilemessages
+$ django-admin compilemessages
 ```
 
-Esto añadirá los mensajes a un archivo compilado llamado _django.mo_ que será leído por la aplicación para realizar la traducción correctamente. Como se puede comprobar, se ha realizado la traducción correctamente:
+Esto añadirá los mensajes a un archivo compilado llamado _django.mo_ que será leído por la aplicación para realizar la traducción correctamente:
 
 ![Traducciones correctas](https://i.ibb.co/QbmzdTK/Traduccion-Realizada.jpg)
 
-Una vez comprobado, el encargado subirá a su rama los cambios, siguiendo la plantilla definida en [Guía de los commits](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente#gu%C3%ADa-de-los-commits) con el siguiente comando:
+El __Encargado__ ahora subirá a su rama los cambios mediante le realización de un commit. Para ello, se seguirá la plantilla definida en [Guía de los commits](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente#gu%C3%ADa-de-los-commits) así como las directrices allí marcadas. Se ejecutarán entonces los siguientes comandos:
 
 ```
-$ git add . (Añade a _stage_ todos los cambios)
-$ git commit -a (Esto permite editar la información del _commit_)
+$ git add . (Añade a stage todos los cambios)
+$ git commit
 $ git push
 ```
 
@@ -89,10 +90,12 @@ Además, en el _commit_ deberá referenciar la incidencia a la que está vincula
 
 ![Commit](https://i.ibb.co/9s4vZYS/Commit.jpg)
 
-**Paso 4: Cierre de la incidencia**
+**Paso 4: Cierre y verificación de la incidencia**
 
-Una vez resuelta la incidencia, el encargado la pasa a _Estado Arreglado_ en el proyecto. Tras esto, como en este caso el responsable de la incidencia es el encargado de la misma, deberá asignar a alguien para que verifique que se ha cumplido el objetivo marcado al abrirse. Jose Antonio Carmona (_joancafom_ en GitHub) será el verificador en este caso:
+Una vez resuelta la incidencia, el __Encargado__ la pasa a _Arreglado_ en el tablero de proyecto. Tras esto llega el turno de la verificación. Como el responsable de la _issue_ coincide con el miembro __Encargado__, deberá designarse una segunda persona que tome el papel de __Revisor__. Para este ejemplo, esta persona será Jose Antonio Carmona (__@joancafom__).
 
 ![Verificador](https://i.ibb.co/RNTFPJf/Verificador.jpg)
 
-El verificador, una vez que comprueba que el objetivo se ha cumplido, pasará el _Estado_ a _Verificado_, faltando solo que el responsable de la incidencia la pase a _Cerrado_ y cierre la incidencia.
+Para realizar la verificación, el miembro en cuestión se descarga los últimos cambios que existen en la rama a la que la funcionalidad hace referencia. Una vez que comprueba que el objetivo se ha cumplido, pasará el _Estado_ a _Verificado_.
+
+Resta el responsable de la iteración funcional por mover la incidencia a _Cerrado_ y proceder con su cierre efectivo.
