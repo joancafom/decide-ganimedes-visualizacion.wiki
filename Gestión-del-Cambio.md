@@ -80,6 +80,8 @@ Un caso específico de Gestión de las Incidencias es aquel en el que una incide
 
 Un buen ejemplo de este proceso podría ser la incidencia [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12). En ella se puede apreciar con claridad varios pasos de los descritos arriba como, por ejemplo, el proceso de estado ``Verificado`` a ``Reprobada``, donde el __Verificador__ de la incidencia explica detalladamente por qué esta incidencia ha sido rechazada.
 
+<hr>
+
 #### Gestión de incidencias externas
 
 ##### Hacia otro subsistema
@@ -106,6 +108,12 @@ Es importante denotar que la palabra ___Título___ no debe aparecer en la propia
 
 <sup>1</sup> _Cómo informar de un bug,_ [Tema 2: Gestión de incidencias](https://hdvirtual.us.es/discovirt/index.php/s/rp2o6K9ZRge3RXT#pdfviewer) (Diapositiva 25)
 
+<hr>
+
+Véase la incidencia [EXT - Recuento de votos en votaciones tipo Weight](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/46) para un claro ejemplo de una incidencia dirigida hacia otro subsistema.
+
+<hr>
+
 #### Hacia nuestro subsistema
 
 Cuando otro equipo de desarrollo encuentre una incidencia, esta se comunicará al coordinador del equipo mediante el sistema de gestión de incidencias del repositorio en común con el resto de coordinadores.
@@ -117,3 +125,5 @@ La incidencia será una copia de la existente en el repositorio compartido, a la
 Durante la creación de la incidencia, esta debe asignarse a una persona. En nuestro contexto, el __Creador__ se la asignará al responsable de la iteración funcional a la que pertenece la incidencia. Sin embargo, si la incidencia que se quiere crear es de carácter general y, por lo tanto, no pertenece a ninguna iteración funcional, se le asignará al coordinador del equipo. La persona a la cual el __Creador__ asigna la incidencia tomará el rol de __Responsable__ de la misma. Una vez asignada y creada la incidencia, automáticamente pasará a estar en el estado ``Nuevo``.
 
 Como norma general, internamente se seguirá el proceso propio de gestión de incidencias. Así, será totalmente posible que la copia de esta incidencia evolucione de forma independiente a la original. Las actualizaciones de la incidencia original en el repositorio común se llevarán a cabo por el coordinador del equipo, no teniendo estas que estar necesariamente ligadas a los cambios internos.
+
+Véase la incidencia [[EXT] - Aplicar post-procesados](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/6) para un claro ejemplo de una incidencia dirigida hacia nuestro subsistema.
