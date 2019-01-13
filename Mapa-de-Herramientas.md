@@ -1,4 +1,5 @@
 ![Mapa de herramientas](https://i.ibb.co/QKsvhnS/Mapa-de-herramientas-EGC.png)
+_Figura 1: Mapa de herramientas_
 
 Para el desarrollo del módulo de Visualización se ha optado por las siguientes herramientas:
 
@@ -9,7 +10,7 @@ Para el desarrollo del módulo de Visualización se ha optado por las siguientes
 * Travis
 * Heroku
 
-Como se puede apreciar en la imagen, dos de las herramientas más importantes que se han utilizado en el desarrollo han sido las herramientas de [gestión del cambio](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Ejercicio-de-Propuesta-de-Cambio) y [gestión del código fuente](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente), para los cuales se han empleado GitHub, que proporciona diversas herramientas útiles a la hora de llevar a cabo la gestión de un proyecto; y Git, para trabajar en un repositorio compartido de forma remota.
+Como se puede apreciar en la _Figura 1_, dos de las herramientas más importantes que se han utilizado en el desarrollo han sido las herramientas de [gestión del cambio](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Ejercicio-de-Propuesta-de-Cambio) y [gestión del código fuente](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-del-C%C3%B3digo-Fuente), para los cuales se han empleado GitHub, que proporciona diversas herramientas útiles a la hora de llevar a cabo la gestión de un proyecto; y Git, para trabajar en un repositorio compartido de forma remota.
 
 La gestión de la [integración continua](https://github.com/joancafom/decide-ganimedes-visualizacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-Integraci%C3%B3n-Continua) se puede llevar a cabo gracias a la herramienta de [Travis](https://travis-ci.com/), ya que esta proporciona una serie de configuraciones que vuelve esta tarea muy sencilla. Travis pasa una serie de tests que el usuario especifica en un fichero de configuración llamado travis.yml, situado en la raíz del proyecto.
 
