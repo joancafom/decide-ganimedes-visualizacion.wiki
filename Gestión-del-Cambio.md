@@ -76,6 +76,8 @@ Un caso específico de Gestión de las Incidencias es aquel en el que una incide
 - Seguidamente, el __Responsable__ eliminará todas las etiquetas de la incidencia relativas a su prioridad y sustituirá la etiqueta de tipología por `wontfix`.
 - Por último, el __Responsable__ cambiará el estado de la incidencia directamente a ``Cerrado`` sin pasar por los estados intermedios, independientemente del estado en el que se encontrase.
 
+<hr>
+
 Un buen ejemplo de este proceso podría ser la incidencia [Desarrollar fichero CSS padre](https://github.com/joancafom/decide-ganimedes-visualizacion/issues/12). En ella se puede apreciar con claridad varios pasos de los descritos arriba como, por ejemplo, el proceso de estado ``Verificado`` a ``Reprobada``, donde el __Verificador__ de la incidencia explica detalladamente por qué esta incidencia ha sido rechazada.
 
 #### Gestión de incidencias externas
